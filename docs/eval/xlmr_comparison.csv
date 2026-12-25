@@ -1,0 +1,7 @@
+﻿setup,model,precision,recall,f1,f1_std,missed_scams(FN),false_alarms(FP)
+A: real only,SVM text,0.869,0.646,0.7,0.182,25.0,10.0
+A: real only,XLM-R text,0.87,0.731,0.777,0.102,19.0,9.0
+A: real only,SVM text+sec,0.971,0.817,0.886,0.021,13.0,2.0
+C: real + synthetic,SVM text,0.819,0.793,0.8,0.153,15.0,13.0
+C: real + synthetic,XLM-R text,0.823,0.874,0.845,0.099,9.0,15.0
+C: real + synthetic,SVM text+sec,0.957,0.859,0.903,0.029,10.0,3.0

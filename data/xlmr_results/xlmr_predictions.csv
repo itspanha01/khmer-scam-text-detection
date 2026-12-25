@@ -1,0 +1,309 @@
+﻿id,language,label,fold,setup,p_scam,pred
+S003,km,1,0,A: real only,0.01,0
+S005,km,1,0,A: real only,0.016,0
+S009,km,1,0,A: real only,0.7057,1
+S010,km,1,0,A: real only,0.0396,0
+S013,km,1,0,A: real only,0.1012,0
+S020,mixed,1,0,A: real only,0.0279,0
+S030,km,1,0,A: real only,0.0272,0
+S031,km,1,0,A: real only,0.9896,1
+S034,km,1,0,A: real only,0.027,0
+S045,km,1,0,A: real only,0.9532,1
+S047,km,1,0,A: real only,0.8144,1
+L010,km,0,0,A: real only,0.0067,0
+L015,mixed,0,0,A: real only,0.0069,0
+L017,km,0,0,A: real only,0.0091,0
+L018,mixed,0,0,A: real only,0.0055,0
+L019,mixed,0,0,A: real only,0.0048,0
+L020,km,0,0,A: real only,0.0085,0
+L027,mixed,0,0,A: real only,0.0073,0
+L033,en,0,0,A: real only,0.0088,0
+L040,mixed,0,0,A: real only,0.0062,0
+L041,mixed,0,0,A: real only,0.0068,0
+L042,mixed,0,0,A: real only,0.0088,0
+L044,en,0,0,A: real only,0.0158,0
+L045,en,0,0,A: real only,0.007,0
+L073,en,0,0,A: real only,0.0076,0
+L079,en,0,0,A: real only,0.0414,0
+L082,en,0,0,A: real only,0.0043,0
+L083,en,0,0,A: real only,0.0047,0
+S062,zh,1,0,A: real only,0.9777,1
+S068,km,1,0,A: real only,0.1358,0
+S069,km,1,0,A: real only,0.8035,1
+S006,en,1,1,A: real only,0.981,1
+S007,en,1,1,A: real only,0.673,1
+S012,en,1,1,A: real only,0.0602,0
+S017,mixed,1,1,A: real only,0.016,0
+S018,en,1,1,A: real only,0.9842,1
+S025,km,1,1,A: real only,0.9896,1
+S037,en,1,1,A: real only,0.9826,1
+S042,km,1,1,A: real only,0.9735,1
+S043,en,1,1,A: real only,0.9892,1
+S044,en,1,1,A: real only,0.9895,1
+S048,km,1,1,A: real only,0.9899,1
+S058,en,1,1,A: real only,0.9692,1
+L009,mixed,0,1,A: real only,0.0164,0
+L022,en,0,1,A: real only,0.0091,0
+L026,mixed,0,1,A: real only,0.0187,0
+L028,mixed,0,1,A: real only,0.0288,0
+L029,mixed,0,1,A: real only,0.018,0
+L035,mixed,0,1,A: real only,0.7276,1
+L050,mixed,0,1,A: real only,0.0149,0
+L051,en,0,1,A: real only,0.0494,0
+L052,en,0,1,A: real only,0.0202,0
+L053,en,0,1,A: real only,0.0145,0
+L054,en,0,1,A: real only,0.0161,0
+L055,en,0,1,A: real only,0.0448,0
+L056,en,0,1,A: real only,0.0199,0
+L057,en,0,1,A: real only,0.8192,1
+L058,en,0,1,A: real only,0.0283,0
+L059,en,0,1,A: real only,0.0173,0
+L080,mixed,0,1,A: real only,0.0897,0
+S065,zh,1,1,A: real only,0.9761,1
+S066,en,1,1,A: real only,0.9626,1
+S014,km,1,2,A: real only,0.9256,1
+S016,en,1,2,A: real only,0.9808,1
+S019,en,1,2,A: real only,0.9709,1
+S024,mixed,1,2,A: real only,0.9891,1
+S027,en,1,2,A: real only,0.1943,0
+S028,en,1,2,A: real only,0.9813,1
+S029,mixed,1,2,A: real only,0.9829,1
+S035,mixed,1,2,A: real only,0.9922,1
+S040,mixed,1,2,A: real only,0.011,0
+S051,km,1,2,A: real only,0.9898,1
+S052,mixed,1,2,A: real only,0.9929,1
+S053,en,1,2,A: real only,0.9858,1
+S059,mixed,1,2,A: real only,0.9629,1
+L001,mixed,0,2,A: real only,0.5379,1
+L003,mixed,0,2,A: real only,0.0087,0
+L004,km,0,2,A: real only,0.0322,0
+L006,mixed,0,2,A: real only,0.0883,0
+L013,mixed,0,2,A: real only,0.0382,0
+L016,km,0,2,A: real only,0.0336,0
+L030,mixed,0,2,A: real only,0.0187,0
+L031,km,0,2,A: real only,0.0191,0
+L032,km,0,2,A: real only,0.0269,0
+L034,mixed,0,2,A: real only,0.16,0
+L036,en,0,2,A: real only,0.0171,0
+L038,en,0,2,A: real only,0.0397,0
+L039,en,0,2,A: real only,0.0252,0
+L043,en,0,2,A: real only,0.0166,0
+L063,en,0,2,A: real only,0.9247,1
+L064,en,0,2,A: real only,0.9672,1
+S067,mixed,1,2,A: real only,0.2821,0
+S070,km,1,2,A: real only,0.9608,1
+S001,km,1,3,A: real only,0.0879,0
+S008,km,1,3,A: real only,0.9864,1
+S021,en,1,3,A: real only,0.9867,1
+S022,mixed,1,3,A: real only,0.9795,1
+S023,en,1,3,A: real only,0.6805,1
+S026,en,1,3,A: real only,0.9851,1
+S036,km,1,3,A: real only,0.9752,1
+S038,km,1,3,A: real only,0.0102,0
+S039,km,1,3,A: real only,0.7549,1
+S046,en,1,3,A: real only,0.9891,1
+S049,km,1,3,A: real only,0.9858,1
+S050,km,1,3,A: real only,0.9885,1
+L005,km,0,3,A: real only,0.008,0
+L008,km,0,3,A: real only,0.0079,0
+L011,km,0,3,A: real only,0.0085,0
+L014,mixed,0,3,A: real only,0.0087,0
+L024,mixed,0,3,A: real only,0.0086,0
+L048,en,0,3,A: real only,0.0153,0
+L049,en,0,3,A: real only,0.0114,0
+L061,en,0,3,A: real only,0.0107,0
+L062,en,0,3,A: real only,0.011,0
+L065,km,0,3,A: real only,0.1992,0
+L066,km,0,3,A: real only,0.2531,0
+L067,km,0,3,A: real only,0.203,0
+L068,km,0,3,A: real only,0.984,1
+L069,en,0,3,A: real only,0.0227,0
+L070,en,0,3,A: real only,0.0158,0
+L081,en,0,3,A: real only,0.0102,0
+S063,zh,1,3,A: real only,0.9849,1
+S064,zh,1,3,A: real only,0.9876,1
+S002,en,1,4,A: real only,0.007,0
+S004,en,1,4,A: real only,0.9896,1
+S011,km,1,4,A: real only,0.9957,1
+S015,km,1,4,A: real only,0.0202,0
+S032,mixed,1,4,A: real only,0.9923,1
+S033,mixed,1,4,A: real only,0.9949,1
+S041,en,1,4,A: real only,0.9839,1
+S054,en,1,4,A: real only,0.0068,0
+S055,mixed,1,4,A: real only,0.9859,1
+S056,km,1,4,A: real only,0.0343,0
+S057,mixed,1,4,A: real only,0.9653,1
+L002,km,0,4,A: real only,0.2996,0
+L007,mixed,0,4,A: real only,0.0044,0
+L012,km,0,4,A: real only,0.0084,0
+L021,km,0,4,A: real only,0.0052,0
+L023,mixed,0,4,A: real only,0.0056,0
+L025,mixed,0,4,A: real only,0.0049,0
+L037,en,0,4,A: real only,0.0046,0
+L046,en,0,4,A: real only,0.4083,0
+L047,en,0,4,A: real only,0.0484,0
+L060,en,0,4,A: real only,0.977,1
+L071,en,0,4,A: real only,0.0053,0
+L072,en,0,4,A: real only,0.0101,0
+L074,mixed,0,4,A: real only,0.9573,1
+L075,en,0,4,A: real only,0.0051,0
+L076,en,0,4,A: real only,0.0043,0
+L077,mixed,0,4,A: real only,0.9869,1
+L078,en,0,4,A: real only,0.0114,0
+S060,en,1,4,A: real only,0.9761,1
+S061,zh,1,4,A: real only,0.9935,1
+S071,mixed,1,4,A: real only,0.994,1
+S003,km,1,0,C: real + synthetic,0.9962,1
+S005,km,1,0,C: real + synthetic,0.9958,1
+S009,km,1,0,C: real + synthetic,0.9903,1
+S010,km,1,0,C: real + synthetic,0.9964,1
+S013,km,1,0,C: real + synthetic,0.9935,1
+S020,mixed,1,0,C: real + synthetic,0.9798,1
+S030,km,1,0,C: real + synthetic,0.996,1
+S031,km,1,0,C: real + synthetic,0.9957,1
+S034,km,1,0,C: real + synthetic,0.9953,1
+S045,km,1,0,C: real + synthetic,0.9901,1
+S047,km,1,0,C: real + synthetic,0.9956,1
+L010,km,0,0,C: real + synthetic,0.0123,0
+L015,mixed,0,0,C: real + synthetic,0.0033,0
+L017,km,0,0,C: real + synthetic,0.0032,0
+L018,mixed,0,0,C: real + synthetic,0.0031,0
+L019,mixed,0,0,C: real + synthetic,0.009,0
+L020,km,0,0,C: real + synthetic,0.0177,0
+L027,mixed,0,0,C: real + synthetic,0.0033,0
+L033,en,0,0,C: real + synthetic,0.0029,0
+L040,mixed,0,0,C: real + synthetic,0.003,0
+L041,mixed,0,0,C: real + synthetic,0.003,0
+L042,mixed,0,0,C: real + synthetic,0.0029,0
+L044,en,0,0,C: real + synthetic,0.0032,0
+L045,en,0,0,C: real + synthetic,0.005,0
+L073,en,0,0,C: real + synthetic,0.0134,0
+L079,en,0,0,C: real + synthetic,0.0318,0
+L082,en,0,0,C: real + synthetic,0.0042,0
+L083,en,0,0,C: real + synthetic,0.0029,0
+S062,zh,1,0,C: real + synthetic,0.9785,1
+S068,km,1,0,C: real + synthetic,0.9956,1
+S069,km,1,0,C: real + synthetic,0.9942,1
+S006,en,1,1,C: real + synthetic,0.9991,1
+S007,en,1,1,C: real + synthetic,0.9845,1
+S012,en,1,1,C: real + synthetic,0.0025,0
+S017,mixed,1,1,C: real + synthetic,0.0017,0
+S018,en,1,1,C: real + synthetic,0.998,1
+S025,km,1,1,C: real + synthetic,0.9989,1
+S037,en,1,1,C: real + synthetic,0.9924,1
+S042,km,1,1,C: real + synthetic,0.9989,1
+S043,en,1,1,C: real + synthetic,0.9982,1
+S044,en,1,1,C: real + synthetic,0.9981,1
+S048,km,1,1,C: real + synthetic,0.9989,1
+S058,en,1,1,C: real + synthetic,0.9975,1
+L009,mixed,0,1,C: real + synthetic,0.0015,0
+L022,en,0,1,C: real + synthetic,0.0009,0
+L026,mixed,0,1,C: real + synthetic,0.0011,0
+L028,mixed,0,1,C: real + synthetic,0.0012,0
+L029,mixed,0,1,C: real + synthetic,0.001,0
+L035,mixed,0,1,C: real + synthetic,0.0016,0
+L050,mixed,0,1,C: real + synthetic,0.0016,0
+L051,en,0,1,C: real + synthetic,0.0019,0
+L052,en,0,1,C: real + synthetic,0.0059,0
+L053,en,0,1,C: real + synthetic,0.0016,0
+L054,en,0,1,C: real + synthetic,0.0018,0
+L055,en,0,1,C: real + synthetic,0.004,0
+L056,en,0,1,C: real + synthetic,0.0012,0
+L057,en,0,1,C: real + synthetic,0.9971,1
+L058,en,0,1,C: real + synthetic,0.0026,0
+L059,en,0,1,C: real + synthetic,0.0013,0
+L080,mixed,0,1,C: real + synthetic,0.0025,0
+S065,zh,1,1,C: real + synthetic,0.9982,1
+S066,en,1,1,C: real + synthetic,0.9986,1
+S014,km,1,2,C: real + synthetic,0.9974,1
+S016,en,1,2,C: real + synthetic,0.9981,1
+S019,en,1,2,C: real + synthetic,0.9935,1
+S024,mixed,1,2,C: real + synthetic,0.9977,1
+S027,en,1,2,C: real + synthetic,0.9713,1
+S028,en,1,2,C: real + synthetic,0.9974,1
+S029,mixed,1,2,C: real + synthetic,0.0041,0
+S035,mixed,1,2,C: real + synthetic,0.998,1
+S040,mixed,1,2,C: real + synthetic,0.0012,0
+S051,km,1,2,C: real + synthetic,0.9982,1
+S052,mixed,1,2,C: real + synthetic,0.9987,1
+S053,en,1,2,C: real + synthetic,0.993,1
+S059,mixed,1,2,C: real + synthetic,0.9942,1
+L001,mixed,0,2,C: real + synthetic,0.0763,0
+L003,mixed,0,2,C: real + synthetic,0.9382,1
+L004,km,0,2,C: real + synthetic,0.0019,0
+L006,mixed,0,2,C: real + synthetic,0.0018,0
+L013,mixed,0,2,C: real + synthetic,0.003,0
+L016,km,0,2,C: real + synthetic,0.0023,0
+L030,mixed,0,2,C: real + synthetic,0.9966,1
+L031,km,0,2,C: real + synthetic,0.9958,1
+L032,km,0,2,C: real + synthetic,0.9948,1
+L034,mixed,0,2,C: real + synthetic,0.0043,0
+L036,en,0,2,C: real + synthetic,0.0028,0
+L038,en,0,2,C: real + synthetic,0.1715,0
+L039,en,0,2,C: real + synthetic,0.0287,0
+L043,en,0,2,C: real + synthetic,0.05,0
+L063,en,0,2,C: real + synthetic,0.991,1
+L064,en,0,2,C: real + synthetic,0.9955,1
+S067,mixed,1,2,C: real + synthetic,0.9963,1
+S070,km,1,2,C: real + synthetic,0.0017,0
+S001,km,1,3,C: real + synthetic,0.379,0
+S008,km,1,3,C: real + synthetic,0.9908,1
+S021,en,1,3,C: real + synthetic,0.9876,1
+S022,mixed,1,3,C: real + synthetic,0.9888,1
+S023,en,1,3,C: real + synthetic,0.9814,1
+S026,en,1,3,C: real + synthetic,0.9926,1
+S036,km,1,3,C: real + synthetic,0.9165,1
+S038,km,1,3,C: real + synthetic,0.4011,0
+S039,km,1,3,C: real + synthetic,0.9906,1
+S046,en,1,3,C: real + synthetic,0.975,1
+S049,km,1,3,C: real + synthetic,0.9877,1
+S050,km,1,3,C: real + synthetic,0.9913,1
+L005,km,0,3,C: real + synthetic,0.2942,0
+L008,km,0,3,C: real + synthetic,0.295,0
+L011,km,0,3,C: real + synthetic,0.9696,1
+L014,mixed,0,3,C: real + synthetic,0.3018,0
+L024,mixed,0,3,C: real + synthetic,0.2864,0
+L048,en,0,3,C: real + synthetic,0.313,0
+L049,en,0,3,C: real + synthetic,0.9293,1
+L061,en,0,3,C: real + synthetic,0.3048,0
+L062,en,0,3,C: real + synthetic,0.3005,0
+L065,km,0,3,C: real + synthetic,0.9747,1
+L066,km,0,3,C: real + synthetic,0.7222,1
+L067,km,0,3,C: real + synthetic,0.9811,1
+L068,km,0,3,C: real + synthetic,0.9933,1
+L069,en,0,3,C: real + synthetic,0.332,0
+L070,en,0,3,C: real + synthetic,0.3025,0
+L081,en,0,3,C: real + synthetic,0.4388,0
+S063,zh,1,3,C: real + synthetic,0.9339,1
+S064,zh,1,3,C: real + synthetic,0.7547,1
+S002,en,1,4,C: real + synthetic,0.4107,0
+S004,en,1,4,C: real + synthetic,0.9691,1
+S011,km,1,4,C: real + synthetic,0.9816,1
+S015,km,1,4,C: real + synthetic,0.4469,0
+S032,mixed,1,4,C: real + synthetic,0.9458,1
+S033,mixed,1,4,C: real + synthetic,0.8918,1
+S041,en,1,4,C: real + synthetic,0.9627,1
+S054,en,1,4,C: real + synthetic,0.6589,1
+S055,mixed,1,4,C: real + synthetic,0.9748,1
+S056,km,1,4,C: real + synthetic,0.9685,1
+S057,mixed,1,4,C: real + synthetic,0.8332,1
+L002,km,0,4,C: real + synthetic,0.2776,0
+L007,mixed,0,4,C: real + synthetic,0.2613,0
+L012,km,0,4,C: real + synthetic,0.2636,0
+L021,km,0,4,C: real + synthetic,0.2598,0
+L023,mixed,0,4,C: real + synthetic,0.2219,0
+L025,mixed,0,4,C: real + synthetic,0.179,0
+L037,en,0,4,C: real + synthetic,0.2116,0
+L046,en,0,4,C: real + synthetic,0.1882,0
+L047,en,0,4,C: real + synthetic,0.181,0
+L060,en,0,4,C: real + synthetic,0.9178,1
+L071,en,0,4,C: real + synthetic,0.1288,0
+L072,en,0,4,C: real + synthetic,0.1314,0
+L074,mixed,0,4,C: real + synthetic,0.2209,0
+L075,en,0,4,C: real + synthetic,0.127,0
+L076,en,0,4,C: real + synthetic,0.0941,0
+L077,mixed,0,4,C: real + synthetic,0.593,1
+L078,en,0,4,C: real + synthetic,0.1135,0
+S060,en,1,4,C: real + synthetic,0.5348,1
+S061,zh,1,4,C: real + synthetic,0.8836,1
+S071,mixed,1,4,C: real + synthetic,0.8299,1

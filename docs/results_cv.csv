@@ -1,0 +1,19 @@
+﻿experiment,model,features,avg_train_rows,accuracy,precision,recall,f1,f1_std,missed_scams(FN),false_alarms(FP)
+A: real only,LogReg,text,123,0.722,0.75,0.532,0.606,0.252,33,10
+A: real only,LogReg,text+sec,123,0.896,0.971,0.803,0.877,0.011,14,2
+A: real only,NaiveBayes,text,123,0.708,0.712,0.548,0.601,0.25,32,13
+A: real only,NaiveBayes,text+sec,123,0.799,0.825,0.731,0.771,0.09,19,12
+A: real only,SVM,text,123,0.773,0.869,0.646,0.7,0.182,25,10
+A: real only,SVM,text+sec,123,0.903,0.971,0.817,0.886,0.021,13,2
+B: real + LLM,LogReg,text,269,0.799,0.85,0.693,0.757,0.125,22,9
+B: real + LLM,LogReg,text+sec,269,0.896,0.971,0.803,0.877,0.011,14,2
+B: real + LLM,NaiveBayes,text,269,0.838,0.828,0.833,0.826,0.091,12,13
+B: real + LLM,NaiveBayes,text+sec,269,0.877,0.825,0.945,0.879,0.063,4,15
+B: real + LLM,SVM,text,269,0.825,0.821,0.82,0.814,0.109,13,14
+B: real + LLM,SVM,text+sec,269,0.916,0.971,0.846,0.903,0.026,11,2
+C: real + LLM + swaps,LogReg,text,627,0.786,0.793,0.735,0.758,0.122,19,14
+C: real + LLM + swaps,LogReg,text+sec,627,0.909,0.971,0.83,0.894,0.028,12,2
+C: real + LLM + swaps,NaiveBayes,text,627,0.793,0.731,0.875,0.796,0.077,9,23
+C: real + LLM + swaps,NaiveBayes,text+sec,627,0.825,0.747,0.945,0.833,0.036,4,23
+C: real + LLM + swaps,SVM,text,627,0.819,0.819,0.793,0.8,0.153,15,13
+C: real + LLM + swaps,SVM,text+sec,627,0.916,0.957,0.859,0.903,0.029,10,3

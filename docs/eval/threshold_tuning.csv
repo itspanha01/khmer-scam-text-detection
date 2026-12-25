@@ -1,0 +1,7 @@
+﻿model,cut_off,precision,recall,f1,missed_scams(FN),false_alarms(FP)
+LogReg,normal (0),0.967,0.831,0.894,12,2
+LogReg,recall-first (F2),0.892,0.93,0.91,5,8
+NaiveBayes,normal (0),0.744,0.944,0.832,4,23
+NaiveBayes,recall-first (F2),0.736,0.944,0.827,4,24
+SVM,normal (0),0.953,0.859,0.904,10,3
+SVM,recall-first (F2),0.775,0.972,0.862,2,20

@@ -1,0 +1,13 @@
+﻿language,model,messages,scams,recall,f1
+Khmer,SVM text,45,28,0.786,0.863
+Khmer,XLM-R text,45,28,0.857,0.814
+Khmer,SVM text+sec,45,28,0.893,0.943
+English,SVM text,62,23,0.783,0.783
+English,XLM-R text,62,23,0.913,0.857
+English,SVM text+sec,62,23,0.913,0.913
+Mixed,SVM text,42,15,0.733,0.667
+Mixed,XLM-R text,42,15,0.8,0.8
+Mixed,SVM text+sec,42,15,0.933,0.933
+Chinese,SVM text,5,5,1.0,1.0
+Chinese,XLM-R text,5,5,1.0,1.0
+Chinese,SVM text+sec,5,5,0.2,0.333

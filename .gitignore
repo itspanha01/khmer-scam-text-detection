@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Trained model (rebuild with scripts/train_final.py)
+models/
+
+# Secrets
+telegram_token.txt
+.env
+
+# Raw screenshots contain private information: never commit them
+Raw Data/
+Raw Data*.pdf

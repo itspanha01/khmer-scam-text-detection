@@ -1,0 +1,12 @@
+.exe
+.bat
+.vbs
+.ps1
+.sh
+.msi
+.com
+.z
+.rar
+.zip
+.7z
+.scr

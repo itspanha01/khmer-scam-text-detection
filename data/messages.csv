@@ -1,0 +1,398 @@
+﻿id,text,label,source,language,scam_type,template_id,has_attachment,source_files,annotator1,annotator2,notes
+S001,"សូមអបអរសាទរ! កូកាកូឡា អបអរសាទរខួប ២០ ឆ្នាំ!
+សូមអបអរសាទរ!
+ថ្ងៃនេះ, 3 មិថុនា, 2021, អ្នកពិតជាមានសំណាងណាស់ដែលត្រូវបានជ្រើសរើសសម្រាប់ការស្ទង់មតិរបស់យើង។ ត្រឹមតែមួយនាទីអ្នកនឹងទទួលបានរង្វាន់ដ៏អស្ចារ្យ!
+យើងបានរៀបចំរង្វាន់មួយចំនួនសម្រាប់អ្នកដែលចូលរួមក្នុងការស្ទង់មតិ.
+អ្នកមានតែប៉ុណ្ណោះ 4 នាទីនិង 16វិនាទី, ដើម្បីឆ្លើយការស្ទង់មតិនេះ!
+រួសរាន់ឡើងចំនួនរង្វាន់ដែលមានមានកំណត់!
+សំណួរទី ១ ក្នុងចំណោម ៤: តើអ្នកស្គាល់កូកា - កូឡាទេ?",1,web,km,fake_prize_survey,T01,0,,1,1,"Fake Coca-Cola survey web page, not a chat message. Fake comment section omitted. Verify '១ ក្នុងចំណោម ៤' (could be ៥)."
+S002,"Discord Nitro distribution from STEAM.
+Get 3 months of Discord Nitro. Offer ends August 24, 2021 at 11am EDT. Customize your profile, share your screen in HD, update your emoji and more!
+https://discorcl.click/steam",1,discord,en,fake_prize,T02,0,,1,1,Lookalike domain discorcl.click. Not Cambodia-specific; consider excluding.
+S003,"ប្រព័ន្ធត្រូវការផ្ទៀងផ្ទាត់លេខទូរស័ព្ទចល័តរបស់អ្នក ដើម្បីបញ្ជាក់ថាអ្នកជាម្ចាស់គណនីនេះ។ នេះគឺដើម្បីការពារភាពឯកជន និងសុវត្ថិភាពគណនីរបស់អ្នក។
+សូមផ្ទៀងផ្ទាត់នៅទីនេះ៖
+https://Gjdherkuk.cruxttdj.top
+បើមិនដូច្នោះទេ ការចូលប្រើគណនីរបស់អ្នកនឹងត្រូវបានរឹតត្បិត!",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,"Sender 'Telegarm' (fake Telegram, Indonesian number, registered Nov 2025)."
+S004,"Subject: Your ACLEDA Account Has Been Suspended
+Dear Valued Customer,
+Unusual login activity was detected on your account.
+Your account is now SUSPENDED.
+Verify your identity within 24 HOURS or your account will be permanently closed.
+>> Click here: http://acleda-secure-verify.com
+ACLEDA Security Team | Tel: <PHONE>",1,email,en,bank_phishing,T04,0,,1,1,From: security@acleda-bank-alert.com. Looks like an illustrative example from an awareness post.
+S005,"គណនីរបស់អ្នកមិនត្រូវបានផ្ទៀងផ្ទាត់អស់រយៈពេលយូរមកហើយ។ សូមផ្ទៀងផ្ទាត់អត្តសញ្ញាណរបស់អ្នកឡើងវិញក្នុងរយៈពេល 8 ម៉ោងដើម្បីរក្សាគណនីរបស់អ្នក។ បើមិនដូច្នោះទេ គណនីរបស់អ្នកនឹងត្រូវបានផ្អាកជាអចិន្ត្រៃយ៍។
+ការផ្ទៀងផ្ទាត់៖ https://info.3jkh940.top",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,Sender 'Teleagrm'. Link preview impersonates Telegram Web.
+S006,"[WING Money]
+Congratulations! You have been selected to receive a $50 bonus reward.
+Claim before it expires TONIGHT: http://wing-bonus-kh.com/claim
+Reply STOP to opt out.",1,sms,en,fake_prize,T06,0,,1,1,Sender name spoofed as 'WING Money'.
+S007,"Caller: ""This is Officer <NAME> from the Cambodia National Police Cybercrimae case.""
+Police Cybercrime Unit. Your number is linked to an online fraud case.""
+Caller: ""To clear your name, give us your ABA account number and OTP code immediately. If you refuse, an arrest warrant will be issued within the hour.""",1,call,en,police_impersonation,T07,0,,1,1,"Phone call transcript, not a text message; garbled text kept as in image. Caller +1 (833) number. Likely AI-generated illustration."
+S008,សេចក្ដីជូនដំណឹងសំខាន់_ក.rar,1,telegram,km,malicious_file,T08,1,,1,1,"Filename only, no caption (16.9 MB .rar). Forwarded from a named personal account (name removed). 10.15.08 also shows an earlier 'Well received. We're checking. Thank you' from the same chat; not included."
+S009,"គណនីរបស់អ្នកហៀបនឹងត្រូវបានផ្អាក។ សូមផ្ទៀងផ្ទាត់លេខទូរស័ព្ទចល័តរបស់អ្នកក្នុងរយៈពេល 24 ម៉ោង តាមរយៈមជ្ឈមណ្ឌលសុវត្ថិភាពដូចខាងក្រោម៖
+https://safaxxx.miniapwa.shop
+ផ្ទៀងផ្ទាត់ឥឡូវនេះដើម្បីលើកការរឹតបន្តឹងនេះ។ ប្រសិនបើអ្នកមិនចាត់វិធានការណាមួយក្នុងរយៈពេល 24 ម៉ោងទេ គណនីរបស់អ្នកនឹងត្រូវបានផ្អាក។",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,Recipient's reply omitted.
+S010,"វេទិកានេះបានជូនដំណឹងដល់អ្នកប្រើប្រាស់ថាគណនីរបស់ពួកគេអាចបង្កហានិភ័យសុវត្ថិភាព។ ដើម្បីធានាថាគណនីរបស់អ្នកមិនត្រូវបានប្រើខុស និងដើម្បីការពារការលេចធ្លាយព័ត៌មានផ្ទាល់ខ្លួន ឬការខាតបង់ផ្នែកហិរញ្ញវត្ថុ សូមផ្ទៀងផ្ទាត់ព័ត៌មានគណនីរបស់អ្នកតាមរយៈទូរសព្ទដៃឱ្យបានឆាប់តាមដែលអាចធ្វើទៅបាន ដើម្បីធានាសុវត្ថិភាពគណនី និងបញ្ជាក់ថាគណនីកំពុងត្រូវបានប្រើប្រាស់ដោយអ្នក។ បើមិនដូច្នោះទេ គណនីរបស់អ្នកនឹងត្រូវបានហាមឃាត់ជាអចិន្ត្រៃយ៍ក្នុងរយៈពេល 24 ម៉ោង។
+ចុចលើតំណភ្ជាប់ផ្លូវការដើម្បីផ្ទៀងផ្ទាត់៖
+https://qtlgramsx.jiuqiuzhibo8.cc",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,Recipient's replies omitted.
+S011,"ក្រុមហ៊ុនមិនតម្រូវអោយតម្កល់ទ្រព្យនឹងមិនមានកាធានានឹងបញ្ចាំឡើយគឺផ្តោតទៅលើអាជីវកម្មជាក់ស្តែង
+មិនមានការដកសេវាអ្វីទាំងអស់មុនទៅជួបរឺក្រោយទៅជួបផ្ទាល់
+ការប្រាក់ 5% / 8%
+មានបង់ប្រចាំអាទិត្យ
+មានបងប្រចាំខែ
+មានបង់ប្រចាំថ្ងៃ
+ចុះជួបផ្ទាល់តាមការជាក់ស្តែងចរចាត្រូវគ្នា រយៈពេលតែ 20 នាទីដាក់ជូនប្រើភ្លាមបាន 🙏🥰💸
+<PHONE>/<PHONE>",1,telegram,km,loan,T11,0,,1,1,Top of message cut off in screenshot. Spelling kept as in original. Recipient's reply omitted.
+S012,"Your ABA account has been restricted from trading, please re-verify the account within 24 hours https://iiil.io/iJnu?eUu=pfoXmVAMnl",1,sms,en,bank_phishing,T12,0,,1,1,Shortened URL. Verify URL case (pfoXmVAMnl vs pfoXmVAMnI).
+S013,"តេឡេក្រាម
+គណនីរបស់អ្នកនឹងត្រូវបានផ្អាកក្នុងរយៈពេល 12 ម៉ោង!
+https://go.upintele.shop
+សូមចុចប៊ូតុងដើម្បីបញ្ចប់ការផ្ទៀងផ្ទាត់ និងដកការរឹតបន្តឹងចេញ!",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,Recipient's reply omitted.
+S014,"អំណោយដល់ប្រជាពលរដ្ឋកម្ពុជា។
+$1.500
+សូមចុច https://assistance-from-the-cambodian-government.sg-vvip.com",1,telegram,km,fake_government_aid,T14,0,,1,1,"Attached news photo with caption 'បារាំងផ្តល់ជំនួយ ៣០០លានអឺរ៉ូ លើវិស័យអាទិភាពមួយចំនួននៅកម្ពុជា' (text in image, not included)."
+S015,"កម្មវិធីបណ្តុះបណ្តាលពិសេស_ស្តីពី_«សហគ្រិនភាព_.z
+ែលត្រូវបានរៀបចំឡើងក្នុងគោលបំណងចែករំលែកចំណេះដឹង និងបទពិសោធន៍ជាក់ស្តែងស្តីពីការត្រៀមខ្លួនក្លាយជាសហគ្រិនប្រកបដោយភាពជោគជ័យ ព្រមទាំងការកសាងសុខដុមរមនា ដល់និស្សិតដែលកំពុងសិក្សា និងនិស្សិតដែលបានបញ្ចប់ការសិក្សា។",1,telegram,km,malicious_file,T15,1,,1,1,12.9 MB .z archive. Caption starts with a broken character in the original. Forwarded from Deleted Account.
+S016,photo_2025-11-21_14-46-19.exe,1,telegram,en,malicious_file,T16,1,,1,1,"Filename only; .exe disguised as photo, forwarded twice from channel '通知'. Group member name removed."
+S017,"រូបភាពភាសាខ្មែរថ្នាក់ទី_១.zip
+កិច្ចតែងការបង្រៀនថ្នាក់ទី_១គ្រប់មុខ.zip
+កិច្ចតែងការបង្រៀនថ្នាក់ទី_៣គ្រប់មុខ.rar
+កិច្ចតែងការបង្រៀនថ្នាក់ទី_២គ្រប់មុខ.zip
+រូបភាពភាសាខ្មែរថ្នាក់ទី_៤.zip
+រូបភាពភាសាខ្មែរថ្នាក់ទី_៣.zip
+ប្រព័ន្ធផ្សព្វផ្សាយផ្លូវការរបស់ក្រុមការងារ E-Learning Cambodia
+https://t.me/teachingmaterail",1,telegram,mixed,malicious_file,T17,1,,1,0,LABEL UNCERTAIN: could be real teaching material; labeled scam because it was filed in Scam/. Channel link misspelled 'materail'. | RESOLVED 2026-11-14 after annotator disagreement: kept scam (filed in Scam/; misspelled channel + archive files)
+S018,"image_2026-08-07_10-36-18.com
+There is the document please check it out",1,telegram,en,malicious_file,T18,1,,1,1,".com executable disguised as image. The recipient's earlier legit message ('Hello bong, when you can send me a bank slept payment...') omitted; it could be a legit sample."
+S019,"Anniversary Celebration Lucky Draw.pdf.z
+If the document reveals that you have won, you will receive a two-night stay in a luxury suite",1,telegram,en,malicious_file,T19,1,,1,1,Double extension .pdf.z. Forwarded from Deleted Account.
+S020,"Telegram
+គណនីរបស់អ្នកត្រូវបានរកឃើញថាជាហានិភ័យ ហើយនឹងត្រូវបិទក្នុងរយៈពេល 12 ម៉ោង!
+https://telegrame.com.cn
+សូមផ្ទៀងផ្ទាត់លេខទូរស័ព្ទរបស់អ្នកតាមរយៈតំណភ្ជាប់ខាងលើ!",1,telegram,mixed,account_verification_phishing,TG_VERIFY,0,,1,1,Lookalike domain telegrame.com.cn.
+S021,"Salary adjustments will tak … ect in November 2026.xlsx.z
+Please view this on a computer.",1,telegram,en,malicious_file,T21,1,,1,1,Filename truncated by Telegram UI. Double extension .xlsx.z. Forwarded from a named personal account (name removed).
+S022,"សេចក្ដីជូនដំណឹងសំខាន់.rar
+15_10-2026Tax Bureau Announcement 🙏
+Note: This page may not open on some mobile devices; please view it on a computer.",1,telegram,mixed,malicious_file,T08,1,,1,1,"22.6 MB .rar, same filename as S008. Forwarded from 'AGC_Procurement_097'. Sender's name and +855 number removed (registered June 2023, not a contact). Second line is a follow-up message from the scammer; recipient's replies omitted."
+S023,"Resume.pdf.z
+Dear Sir/Madam
+
+I am very happy to see your job posting for the position of HR and Admin supervisor/Deputy HR and Admin Manager on telegram.
+I feel that my skills and experience are a perfect fit for this position.
+Please feel free to contact me to arrange an interview.
+Thank you for your time. I look forward to learning more about this opportunity.
+
+Best Regard
+
+John Doe",1,telegram,en,malicious_file,T23,1,,1,1,"998.5 KB, double extension .pdf.z disguised as a job application. Forwarded from 'Attacker' and signed 'John Doe': probably a reconstructed demo from an awareness video, not a real capture."
+S024,"photo_2026-07-22_10-20-40.exe
+ជួយពិនិត្យបន្តិច",1,telegram,mixed,malicious_file,T16,1,,1,1,17.8 MB .exe disguised as photo (same photo_<timestamp>.exe pattern as S016). Forwarder name blurred in source.
+S025,តារាងប្រាក់ខែខែ.exe,1,telegram,km,malicious_file,T25,1,,1,1,"Filename only, 17.8 MB. Forwarded from 'តារាងប្រាក់ខែខែ 6' (salary table, month 6)."
+S026,"Construction Sched…urement List'.docx.z
+Good afternoon. Please review this and get back to me.",1,telegram,en,malicious_file,T26,1,,1,1,22.5 MB. Filename truncated by Telegram UI. Double extension .docx.z; stray apostrophe kept as in original.
+S027,"PRE_MATCH_REPO…MOR-LESTE.DWG.Z
+(PC version) Please use a computer.",1,telegram,en,malicious_file,T27,1,,1,1,16.3 MB. Filename truncated by Telegram UI (probably ...TIMOR-LESTE). Double extension .DWG.Z. Forwarded from a named personal account (name removed).
+S028,photo_2026-04-25_11-15-181.exe,1,telegram,en,malicious_file,T16,1,,1,1,"Filename only, 3.7 MB .exe disguised as photo. Forwarded from channel '公司财务群' (company finance group), 4.2K views."
+S029,"បញ្ជីប្រចាំមួយមួយថ្ងៃពេញ.exe
+Daily Billing Details — Updated Daily",1,telegram,mixed,malicious_file,T29,1,,1,1,3.6 MB .exe. Top of screenshot (forwarder) cut off.
+S030,"សេចក្តីជូនដំណឹងបន្ទាន់ ! ! !
+គណនីរបស់អ្នកត្រូវបានគេរកឃើញថាបានបំពានច្បាប់ផ្លូវការ។
+សូមដោះស្រាយបញ្ហានេះជាបន្ទាន់៖
+https://NSydjeghD.g2gilv.top
+បើមិនដូច្នោះទេ អ្នកប្រថុយនឹងការហាមឃាត់។",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,Random-subdomain .top link. Sender not visible.
+S031,សុន្ទរកថារបស់_ឯកឧត្ត…រាជាណាចក្រកម្ពុជា.exe,1,telegram,km,malicious_file,T31,1,,1,1,"Filename only, 3.6 MB .exe posing as a speech. Forwarded from 'Samdech Hun Sen of Cambodia' (impersonation), 75.4K views. Filename truncated by Telegram UI; red circle is from the source video."
+S032,"photo.exe
+ជំរាបសួរ,តើអ្នកដឹងថាគាត់? គាត់បានស្លាប់ជាអកុសល",1,telegram,mixed,malicious_file,T32,1,,1,1,"255.5 KB .exe disguised as photo, with 'do you know this person? they died' lure. Yellow highlight is from the source."
+S033,"…យបំផុត_2026_August.rar
+PC version file 🙏",1,telegram,mixed,malicious_file,T33,1,,1,1,"VERIFY: start of the Khmer filename is too blurry to transcribe (mentions ពន្ធដារ / tax); extension cut off at screen edge ('.ra'), assumed .rar. 17.4 MB."
+S034,"សេចក្តីជូនដំណឹងបន្ទាន់៖
+
+គណនីរបស់អ្នកត្រូវបានប្រព័ន្ធដាក់ទង់សម្គាល់ថាមានសកម្មភាពមិនប្រក្រតី ហើយការអនុញ្ញាតចូលប្រើរបស់អ្នកនឹងត្រូវបានដាក់កម្រិតក្នុងពេលឆាប់ៗនេះ។ សូមចុចលើតំណភ្ជាប់ខាងក្រោមដើម្បីបញ្ចប់ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណក្នុងរយៈពេល 24 ម៉ោង។ បើមិនដូច្នោះទេ គណនីរបស់អ្នកនឹងត្រូវបានលុបចោលជាអចិន្ត្រៃយ៍។
+https://xfoh.hgfdjgfhkhlkh.xyz",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,Link preview impersonates Telegram Web. Random-string .xyz domain.
+S035,"ផែនការអាជីវកម្ម៖ CLEAN.PDF.rar
+For business plan",1,telegram,mixed,malicious_file,T35,1,,1,1,"2.0 MB, double extension .PDF.rar. Forwarded from an account named '-', 791 views."
+S036,"ប្រាក់បាន…
+អ្នកទទួលបាន $18.5។ ចុចដើម្បីមើលឥឡូវនេះ។",1,web,km,bank_phishing,T36,0,,1,1,Browser push notification from site 'en.softo…' using the ABA Mobile logo; title truncated by Android UI. Shown 3 times identically; kept once.
+S037,01.SUPPLY DOOR&WINDO … CT FOR NEO VILLA.pdf.exe,1,telegram,en,malicious_file,T37,1,,1,1,"Filename only, 107.0 MB, double extension .pdf.exe. Filename truncated by Telegram UI. Forwarded from Deleted Account."
+S038,"របាយការណ៍អនុលោមភាពរបស់ប្រទេសកម្ពុជា_2.7z
+2026-07-09
+របាយការណ៍ស្តីពីការត្រួតពិនិត្យការអនុលោមតាមច្បាប់របស់ក្រុមហ៊ុនកម្ពុជា",1,telegram,km,malicious_file,T38,1,,1,1,VERIFY: 11.1 MB .7z. Caption has a second line too blurry to transcribe reliably (mentions internal audit / operations); omitted.
+S039,កម្មវិធីឧបត្ថម្ភធនកម្ពុជា_pdf.z,1,telegram,km,malicious_file,T39,1,,1,1,"Filename only, 16.9 MB .z archive disguised as PDF ('Cambodia subsidy program')."
+S040,"ជួយពិនិត្យបន្តិច.exe
+$380.00 paid by <NAME> (*672) on Jun 23, 10:26 AM via ABA PAY at genius by <NAME>. Trx. ID: 178125278255491, APV: 994007.",1,telegram,mixed,malicious_file,T40,1,,1,1,15.2 MB .exe forwarded from a channel impersonating 'PayWay by ABA'; caption copies an ABA payment receipt. 64.3K views. Payer/merchant names replaced with <NAME>.
+S041,"CV_<NAME>.exe
+Dear Hiring Manager,
+
+I want to apply for the job of IT Officer. I am a hardworking and honest person.
+
+I have attached my resume for you to see. I hope you will consider my application.
+
+Thank you for your time.
+
+Sincerely,
+<NAME>",1,telegram,en,malicious_file,T41,1,,1,1,225.5 KB .exe posing as a CV / job application. Applicant name replaced with <NAME>.
+S042,ជំហានទី៤_ការពិនិត្យតា…និងវាយតម្លៃ_វ…exe,1,telegram,km,malicious_file,T42,1,,1,1,VERIFY: filename truncated by Telegram UI and partly covered by red annotation. 15.2 MB .exe ('Step 4: inspection ... and evaluation'). Same file forwarded twice; kept once. Forwarder redacted in source.
+S043,Important documents and customer information.exe,1,telegram,en,malicious_file,T43,1,,1,1,"Filename only, 8.1 MB .exe, 1.1K views. Forwarder partly redacted in source."
+S044,"Important documents, view privately.exe",1,telegram,en,malicious_file,T43,1,,1,1,"Filename only, 8.1 MB .exe forwarded from Deleted Account. Same size and wording as S043, grouped as T43."
+S045,"‼️ គណនីរបស់អ្នកមានបញ្ហាហើយ‼️
+សូមចុចលីងនេះឲ្យបានលឿនបំផុត បើមិនដូច្នេះទេ គណនីរបស់អ្នកនឹងត្រូវបង្កក
+https:///2th.me/ababank1?a00SYt+",1,sms,km,bank_phishing,T45,0,,1,1,Account-freeze threat with link impersonating ABA ('ababank1' on 2th.me); URL has a malformed triple slash. Source app assumed SMS from the bubble style.
+S046,Business Presentation.pdf.exe,1,sms,en,malicious_file,T46,1,,1,1,"Filename only, 8.13 MB, double extension .pdf.exe. Messaging app unclear (dark bubble with Download link); source set to sms, VERIFY."
+S047,"អ្នកប្រើប្រាស់ជាទីគោរព ប្រព័ន្ធបានរកឃើញថាគណនីរបស់អ្នកមានចន្លោះប្រហោងជាច្រើន ហើយអាចត្រូវបានលួច។ ប្រព័ន្ធតម្រូវឱ្យអ្នកផ្ទៀងផ្ទាត់ព័ត៌មាន។ សូមដោះស្រាយវាក្នុងរយៈពេល 48 ម៉ោង។
+
+https://yk42777.trovina.top
+
+បើមិនដូច្នោះទេ ប្រព័ន្ធនឹងដោះស្រាយការបំពាននេះបន្ទាប់ពី 48 ម៉ោង។ យើងសូមអភ័យទោសចំពោះភាពរអាក់រអួល។",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,VERIFY: text is small and blurry (frame from an ACLEDA Bank awareness TikTok video). Sender 'Telegram'; link preview impersonates Telegram.
+S048,តារាងប្រាក់ខែខែ.exe.exe,1,telegram,km,malicious_file,T25,1,,1,1,"Filename only, 17.8 MB, double .exe.exe. Forwarded from 'តារាងប្រាក់ខែខែ 7' (salary table, month 7); same lure as S025 (month 6). From a TikTok awareness video collage."
+S049,បញ្ជីឈ្មោះអ្នកទទួលរង្វាន់ .exe.exe,1,telegram,km,malicious_file,T49,1,,1,1,"Filename only ('list of prize winners'), 17.8 MB, double .exe.exe, same forwarder as S048."
+S050,ផ្ទៀងផ្ទាត់ប៉ុងលក់.rar,1,telegram,km,malicious_file,T50,1,,1,1,"VERIFY: Khmer filename small/blurry. 1 MB .rar ('verify sales receipt'), 6.7K views."
+S051,"photo_2026-…09-48-23.exe
+ជួយពិនិត្យបន្តិច",1,telegram,km,malicious_file,T16,1,,1,1,"18.2 MB .exe disguised as photo, filename truncated by Telegram UI. Same caption as S024."
+S052,"photo_2025-07-16_16-30-11.exe
+以上快递单号的收件人或者寄件人看到信息请马上私聊我
+ការផ្ញើសារតែមួយលេខខាងលើនៃអ្នកទទួលឬអ្នកផ្ញើ មើលឃើញព័ត៌មានសូមជជែកខ្ញុំភ្លាមៗ",1,telegram,mixed,malicious_file,T16,1,,1,1,"6.1 MB .exe disguised as photo, forwarded from channel 'Aliexpress 速卖通'. Caption is Chinese + machine-translated Khmer (fake parcel tracking lure). 2.2K views."
+S053,photo_2025-10-19_15-21-181.exe,1,telegram,en,malicious_file,T16,1,,1,1,"Filename only, 2.5 MB .exe disguised as photo, forwarded from '公司财务群' (same channel as S028). 22.6K views."
+S054,PUR#TECH 2607-0285 Send to DHMβ.xlsx.zip,1,telegram,en,malicious_file,T54,1,,1,1,"Filename only, 23.3 MB .xlsx.zip posing as a purchase order. Forwarded from a personal account (name omitted)."
+S055,សូមចុចដើម្បីមើលព័ត៌មាន៖ Business Plan.exe,1,telegram,mixed,malicious_file,T55,1,,1,1,"Illustrative example from a Khmer awareness video, not a captured message."
+S056,សូមចុចតំណភ្ជាប់ដើម្បីមើលព័ត៌មាន៖ fake.t4legram_li4nk.xyz,1,telegram,km,account_verification_phishing,T56,0,,1,1,"Illustrative example from a Khmer awareness video (typosquatted Telegram link), not a captured message."
+S057,សូមចុចដើម្បីមើលឯកសារ៖ Work Document.bat,1,telegram,mixed,malicious_file,T57,1,,1,1,"Illustrative example from a Khmer awareness video, not a captured message."
+S058,<PHONE>.exe,1,telegram,en,malicious_file,T58,1,,1,1,"Filename was a phone number (+91 prefix), replaced with <PHONE>. 2.8 MB .exe forwarded from 'Customer Information', 331.3K views."
+S059,"photo_2025-12-14_21-42-29.exe
+Cost reference for the building materials industry. Please contact me if interested. Please open this image on a computer.
+建材行业成本参考。如有兴趣，请与我联系。请在电脑上打开此图片。",1,telegram,mixed,malicious_file,T16,1,,1,1,2.3 MB .exe disguised as photo; English + Chinese caption asks to open 'image' on a computer.
+L001,សូមប្រុងប្រយ័ត្ន! នេះអាចជាការក្លែងបន្លំ។ ABA Bank មិនដែលទាមទារឲ្យអតិថិជនបង់ថ្លៃមុនសិនដើម្បីទទួលបានរង្វាន់ឡើយ។ ប្រសិនបើអ្នកទទួលបានសារដូចនេះ សូមកុំធ្វើតាម និងទាក់ទងទៅកាន់ ABA Bank ដោយផ្ទាល់តាមលេខ 1-800-203-203 ឬអ៊ីមែល info@ababank.com ដើម្បីរាយការណ៍។,0,web,mixed,,L001,0,,0,0,"Reply in a chat UI (copy/thumbs icons), likely ABA's assistant/chatbot rather than an SMS. Hard negative: bank name, phone number, email, 'scam' wording."
+L002,"សូមផ្ទៀងផ្ទាត់លេខទូរសព្ទអ្នក ដើម្បីបញ្ជាក់សុវត្ថិភាពផ្ទាល់ខ្លួន។
+
+ចូលរួមយុទ្ធនាការផ្ទៀងផ្ទាត់អត្តសញ្ញាណអ្នកប្រើប្រាស់ស៊ីមកាត ឱ្យបានគ្រប់ៗគ្នា ដោយគ្រាន់តែអនុវត្តតាមវីដេអូនេះ៖ https://go.gov.kh/mptc/simverifier",0,sms,km,,L002,0,,0,0,"MPTC government SMS. Hard negative: 'verify your number' + link, same wording pattern as verification phishing."
+L003,"🚨 MPTC៖ សូមកុំបើក ឬដំណើរការ (Run) ឯកសារ .exe .bat .vbs .ps1 .sh .msi .scr ដែលទទួលតាម Telegram ឬកម្មវិធីផ្ញើសារផ្សេងៗ ព្រោះអាចមានមេរោគលួចទិន្នន័យ។ បើកតែឯកសារពីប្រភពដែលទុកចិត្ត។
+
+ស្វែងបន្ថែម https://go.gov.kh/mptc/cyber-alert2677",0,sms,mixed,,L003,0,,0,0,MPTC cyber alert SMS. Hard negative: lists dangerous file extensions and a link; will trip any extension-based feature.
+L004,ខ្មែររួបរួម ខ្មែរខ្លាំង! សូមទស្សនាបទ «គន់មើលទៅមេឃ» បង្ហាញពីកម្លាំងសាមគ្គីជាតិ និងការគាំទ្រការពារមាតុភូមិ។ ចុចទស្សនា៖ https://go.gov.kh/mptc/v1 តាមរយៈតំណភ្ជាប់នេះ។,0,sms,km,,L004,0,,0,0,MPTC government SMS with link.
+L005,សូមចូលរួមវេទិការដ្ឋាភិបាលឌីជីថល និងពិព័រណ៍បច្ចេកវិទ្យាឌីជីថល ចាប់ពីថ្ងៃទី៥-៧ ខែធ្នូ ឆ្នាំ២០២៥ នៅកោះពេជ្រ អគារ G-L ដោយគ្រាន់តែចុះឈ្មោះតាមរយៈ https://go.gov.kh/mptc/event-dgf25 និងដើម្បីស្វែងយល់អំពីកម្មវិធីនេះ សូមទស្សនាវីដេអូតាមរយៈ https://go.gov.kh/mptc/dgf25។,0,sms,km,,L005,0,,0,0,MPTC event invitation SMS with two links.
+L006,តើគួរត្រៀមអ្វីខ្លះនៅពេលសម្ភាសការងារជាមួយនិយោជក? ចង់ដឹងច្បាស់អំពី ១៨ គន្លឹះសំខាន់ៗក្នុងការសម្ភាសការងារ សូមទាក់ទងមក NEA តាមរយៈ ១២៨៦ ឬ www.nea.gov.kh,0,sms,mixed,,L006,0,,1,0,National Employment Agency SMS. Hard negative: job topic + link. | RESOLVED 2026-11-14 after annotator disagreement: legit (official nea.gov.kh)
+L007,ចេះរៀបចំ CV ហើយឬនៅ? សូមទាក់ទងមក NEA តាមរយៈ ១២៩៧ ឬ ១២៨៦ ឬ www.nea.gov.kh,0,sms,mixed,,L007,0,,0,0,National Employment Agency SMS.
+L008,ចុះឈ្មោះបង្រៀនសិស្សពីកម្រិតថ្នាក់ទី៧ ដល់ទី១២ ជាមួយមាតិកាអប់រំឌីជីថលដោយឥតគិតថ្លៃលើ elearning.ebc.edu.kh ព័ត៌មានបន្ថែមសូមទំនាក់ទំនង 012299600,0,sms,km,,L008,0,,0,0,"Education e-learning promo SMS. Hard negative: 'free', link, phone number (organisation hotline, kept)."
+L009,មិនទាន់មានទំនុកចិត្តក្នុងការដាក់ពាក្យស្វែងរកការងារមែនទេ? NEA អាចជួយអ្នកបាន! យុវជនអាចមកទទួលសេវាប្រឹក្សាយោបល់ការងារ និងអាជីព និង ត្រៀមខ្លួនសម្ភាសន៍ការងារជាមួយ NEA ដើម្បីបង្កើនទំនុកចិត្ត ដាក់ពាក្យស្វែង រកការងារ តាមរយៈ ១២៩៧ ឬ ១២៨៦ ឬ www.nea.gov.kh,0,sms,mixed,,L009,0,,0,0,National Employment Agency SMS.
+L010,"អង្គរសង្ក្រាន្តសូមស្វាគមន៍ពុកម៉ែបងប្អូនចូលរួមទស្សនាផ្ទាំងទស្សនីយភាព និងលេងល្បែងកម្សាន្ត ក្នុងកម្មវិធីនានាដោយស្នាមញញឹមសាទរសង្ក្រាន្តឆ្នាំថ្មី
+https://www.fb.com/AngkorSankranta/",0,sms,km,,L010,0,,0,0,Angkor Sankranta festival SMS with fb.com link.
+L011,ការជ្រើសរើស និងបញ្ជូនពលករ ទៅធ្វើការនៅបរទេស ដោយគ្មានការអនុញ្ញាតពីក្រសួងការងារ និងបណ្តុះបណ្តាលវិជ្ជាជីវៈ គឺជាអំពើជួញដូរមនុស្ស។ សូមពិនិត្យមើលបញ្ជីឈ្មោះទីភ្នាក់ងារដែលស្របច្បាប់តាមរយៈតំណភ្ជាប់ https://tracking.ocwc.co/។ ករណី សង្ស័យ សូមទំនាក់ទំនង ១២៩៧ ឬ ១២៨៦,0,sms,km,,L011,0,,0,0,Ministry of Labour anti-trafficking SMS. Hard negative: link on a non-.gov.kh domain (.co).
+L012,"ព្រឹត្តិការណ៍អង្គរសង្ក្រាន្តរង់ចាំស្វាគមន៍ពុកម៉ែបងប្អូននៅសៀមរាបអង្គរ ថ្ងៃទី១៤-១៦ ខែមេសា ឆ្នាំ២០២៥
+https://www.facebook.com/AngkorSankranta/",0,sms,km,,L012,0,,0,0,Angkor Sankranta festival SMS.
+L013,កំពុងរកការងារ ឬចង់ផ្លាស់ប្តូរការងារថ្មីមែនទេ? សូមទាក់ទងមក NEA តាមរយៈ ១២៩៧ ឬ ១២៨៦ ឬ www.nea.gov.kh ដើម្បីទទួលបានឱកាសការងារភ្លាមៗ,0,sms,mixed,,L013,0,,0,0,National Employment Agency SMS. Hard negative: job offer + 'immediately' wording.
+L014,ចង់បានការងារលឿន និងមានប្រាក់ចំណូល ចូលរៀនជំនាញវិជ្ជាជីវៈ នៅ TVET។ ចុះឈ្មោះ ឥឡូវនេះ www.tvet.gov.kh ឬទាក់ទង ១២៩៧ ឬ ១២៨៦,0,sms,mixed,,L014,0,,0,0,"TVET SMS. Hard negative: 'fast job, income, register now' reads like a job scam."
+L015,លោកអ្នកអាចស្វែងរកការងារ ឬជ្រើសរើសបុគ្គលិកបានដោយស្រួល និងគ្រប់ទីកន្លែងជាមួយទីភ្នាក់ងារជាតិមុខរបរ និងការងារ (NEA)។ សូមចូលទៅកាន់គេហទំព័រ www.nea.gov.kh ឬតាមរយៈលេខ ១២៩៧ ឬ ១២៨៦,0,sms,mixed,,L015,0,,0,0,National Employment Agency SMS.
+L016,ឱកាសការងារ ៣ម៉ឺនកន្លែងក្នុងពិព័រណ៍ការងារនាថ្ងៃ២៦-២៧ តុលា ២០២៤ នៅអគារពិព័រណ៍កោះពេជ្រ។ ទាក់ទង ១២៩៧ ឬ ១២៨៦ ឬ https://careerfair.nea.gov.kh,0,sms,km,,L016,0,,0,0,National Employment Agency job fair SMS.
+L017,មានជំនាញ មានការងារ មានចំណូល និងជីវភាពកាន់តែល្អប្រសើរ។ ចុះឈ្មោះឥឡូវនេះ https://tvet.gov.kh/ ឬទាក់ទង ១២៩៧ ឬ ១២៨៦,0,sms,km,,L017,0,,0,0,TVET SMS.
+L018,បំប៉នសមត្ថភាពត្រៀមប្រឡងបាក់ឌុប ជាមួយវីដេអូ និងអត្រាកំណែវិញ្ញាសា តាម “បាក់ឌុប” ក្នុង “ទូរសិក្សា-Duraseksa” App ឬចុចលីងនេះ https://bac2.duraseksa.gov.kh,0,sms,mixed,,L018,0,,0,0,Ministry of Education Duraseksa SMS. Hard negative: 'click this link' wording.
+L019,"ការសិក្សាកាន់តែងាយស្រួល ជាមួយវេបសាយអប់រំឌីជីថលរបស់ក្រសួងអប់រំ យុវជន និងកីឡា www.duraseksa.gov.kh
+ឬទាញយក App ""ទូរសិក្សា - Duraseksa"" ពី https://shorturl.at/vhCrx",0,sms,mixed,,L019,0,,0,0,Ministry of Education SMS. Hard negative: contains a URL shortener (shorturl.at) from a legitimate sender.
+L020,ជួបគ្នានៅថ្ងៃទី២២ ខែមិថុនា ឆ្នាំ២០២៤ ក្នុងព្រឹត្តិការណ៍ប្រគំតន្ត្រីដ៏អស្ចារ្យ ដើម្បីអបអរសាទរ «ទិវាអន្តរជាតិប្រយុទ្ធប្រឆាំងគ្រឿងញៀន» ចាប់ពីម៉ោង ៦ ល្ងាច ដល់ ៩:៣០ យប់ នៅមុខសាលមហោស្រពកោះពេជ្រ។ សូមចុចតំណភ្ជាប់ដើម្បីទស្សនាវីដេអូ http://mptc.gov.kh/nodrug,0,sms,km,,L020,0,,0,0,MPTC event SMS. Hard negative: plain http:// link and 'click the link' wording.
+L021,ចូលរួមទស្សនាដោយសេរីក្នុងពិព័រណ៍រដ្ឋាភិបាលឌីជីថល និងបច្ចេកវិទ្យាឌីជីថលកម្ពុជា-អន្តរជាតិ នៅកោះពេជ្រ (អគារ H-L) ចាប់ពីថ្ងៃទី១១-១៣ ខែមីនា ឆ្នាំ២០២៤។ ព័ត៌មានលម្អិតសូមចូលទៅកាន់ https://www.go.gov.kh/expo ។,0,sms,km,,L021,0,,0,0,Government digital expo SMS. Hard negative: 'free'.
+L022,Hi there! Please help us improve our service by taking a short survey about your recent interaction with a Smart agent:https://smart.com.kh/survey?id=MjMyOTUyNTA-&lang=EN,0,sms,en,,L022,0,,0,0,Smart Axiata survey SMS. Hard negative: survey link with opaque id parameter (compare fake_prize_survey scams). Same survey as L023 in Khmer.
+L023,សូមជំរាបសួរ! តើលោកអ្នកយល់យ៉ាងណាដែរ បន្ទាប់ពីលោកអ្នកបានទាក់ទងទៅភ្នាក់ងារផ្តល់សេវាកម្ម Smart នាពេលថ្មីៗនេះ? សូមចូលរួមក្នុងការស្ទង់មតិយោបល់ ដើម្បីស្តាបនា និងពង្រឹងសេវាកម្មរបស់យើងខ្ញុំ៖ :https://smart.com.kh/survey?id=MjMxMTk1ODQ-&lang=KH,0,sms,mixed,,L023,0,,0,0,"Smart Axiata survey SMS (Khmer version of L022, different id)."
+L024,គម្រោង cellcard AO MOBILE 1 ដុល្លារ បានបន្តភ្ជាប់ឡើងវិញដោយជោគជ័យ មានសុពលភាពរហូតដល់ 01-11-2026 23:01:34។ ដើម្បីពិនិត្យសមតុល្យ សូមចុច *1201# ឬចូលទៅកាន់ cellcard app https://sl.cellcard.com.kh/p7P4i,0,sms,mixed,,L024,0,,0,0,"Cellcard plan renewal SMS. Hard negative: money amount, short link."
+L025,លោកអ្នកបានបញ្ចូលទឹកប្រាក់ $1.00 មានសុពលភាពដល់ 19-05-2027 23:59។ លោកអ្នកអាចពិនិត្យ សមតុល្យក្នុងគណនី និងសុពលភាពតាមរយៈ cellcard app https://bit.ly/smsccappmb ឬចុច*1201# រួចចុចបញ្ជូន។,0,sms,mixed,,L025,0,,0,0,Cellcard top-up confirmation. Hard negative: money amount + bit.ly shortener from a legitimate telco.
+L026,ប្រសិនបើលោកអ្នកមិនអាចប្រើប្រាស់អ៊ីនធឺណិត ឬមិនអាចហៅទូរសព្ទចេញបានទេ សូមពិនិត្យសមតុល្យតាមរយៈ cellcard app https://sl.cellcard.com.kh/p7P4i ឬចុច*1201# រួចចុចបញ្ជូន។,0,sms,mixed,,L026,0,,0,0,Cellcard SMS.
+L027,លោកអ្នកមិនមានទឹកប្រាក់ គ្រប់គ្រាន់ដើម្បីបន្តភ្ជាប់ គម្រោង cellcard AO MOBILE 1 ដុល្លារ ទេ។ សូមប្រាកដថាគណនី របស់លោកអ្នកមានទឹកប្រាក់គ្រប់គ្រាន់។ លោកអ្នកអាចពិនិត្យគណនីតាមរយៈ cellcard app https://sl.cellcard.com.kh/NFKqt,0,sms,mixed,,L027,0,,0,0,Cellcard insufficient balance SMS. Hard negative: account/balance warning + short link.
+L028,"គម្រោង cellcard AO MOBILE $1 របស់អ្នកផុតសុពលភាពនៅថ្ងៃទី 24/10/2026 19:52:08។ សូមបញ្ចូលទឹកប្រាក់ $1 ទៅក្នុងគណនីរបស់អ្នក ដើម្បីបន្តគម្រោងរបស់អ្នកឡើងវិញ និងបន្តរីករាយជាមួយអត្ថប្រយោជន៍របស់អ្នក។
+
+📲 ដើម្បីពិនិត្យទឹកប្រាក់ សូមចុច *1201# អ្នកអាចបញ្ចូលទឹកប្រាក់ និងគ្រប់គ្រងគម្រោងរបស់អ្នកតាមរយៈ៖ https://sl.cellcard.com.kh/NFKqt",0,sms,mixed,,L028,0,,0,0,"Cellcard plan expiry SMS. Hard negative: 'expired', money amount, short link."
+L029,"[ពាណិជ្ជកម្ម]
+មើលរឿងភាគចិន រឿងភាគកូរ៉េ រឿង Anime និងភាពយន្តល្បីៗជាច្រើនជាមួយ iQIYI VIP។
+
+ត្រឹមតែ $1.99/សប្តាហ៍!
+ដើម្បីភ្ជាប់ iQIYI VIP ចុចទីនេះ៖ https://engagex.com.kh/km/iqiyi",0,sms,mixed,,L029,0,,1,0,"Labelled advertisement SMS (iQIYI via engagex). Hard negative: price, 'click here', third-party domain. | RESOLVED 2026-11-14 after annotator disagreement: legit (marked advertisement, real service)"
+L030,បរិច្ចាគជូនមូលនិធិគន្ធបុប្ផាកម្ពុជា ដើម្បីរួមគ្នាជួយសង្គ្រោះជីវិតកុមារនៅកម្ពុជា! សូមចុចតំណ (Link) នេះដើម្បីបរិច្ចាគ៖ https://epayment.acledabank.com.kh/wRx1Z4Gzqzi8zMDq/pay,0,sms,mixed,,LT_KANTHA_DONATE,0,,0,0,"Kantha Bopha donation SMS via ACLEDA e-payment. Hard negative: bank payment link + 'click the link'. Same link as L031, L032."
+L031,"តស់ ! ចូលរួមគាំទ្រ ក្នុងយុទ្ធនាការ ""១ម៉ឺនរៀល១ម៉ឺននាក់"" ឆ្នាំ២០២៥ របស់មូលនិធិគន្ធបុប្ផាកម្ពុជា តាមរយៈតំណនេះ https://epayment.acledabank.com.kh/wRx1Z4Gzqzi8zMDq/pay",0,sms,km,,LT_KANTHA_DONATE,0,,0,0,Kantha Bopha donation SMS (same link as L030).
+L032,សូមចូលរួមបរិច្ចាគជូនមូលនិធិគន្ធបុប្ផាកម្ពុជា ក្នុងយុទ្ធនាការ “១ម៉ឺនរៀល ១ម៉ឺននាក់” សម្រាប់កុមារនៅកម្ពុជាតាមរយៈតំណនេះ https://epayment.acledabank.com.kh/wRx1Z4Gzqzi8zMDq/pay,0,sms,km,,LT_KANTHA_DONATE,0,,0,0,Kantha Bopha donation SMS (same link as L030).
+L033,Tap to reset your Instagram password: https://ig.me/1SLYJN2nkEey,0,sms,en,,L033,0,,0,0,"Instagram password reset SMS (user-initiated). Hard negative: account/password + short link, near-identical to account phishing."
+L034,"រីករាយជាមួយការបញ្ចុះតម្លៃ 40% ពីហាង Pasta Corner។
+ចុចទីនេះដើម្បីកម្ម៉ង់ឥឡូវនេះតាមរយៈ Wingmall៖ https://wingmall.onelink.me/qIVW/zx2exqpr
+
+លក្ខខណ្ឌផ្សេងៗត្រូវបានអនុវត្ត។",0,sms,mixed,,L034,0,,0,0,"Wingmall promo SMS. Hard negative: discount, 'click here', onelink.me redirect."
+L035,"កម្មវិធីពិសេសចុងឆ្នាំពី Pizza Hut Cambodia សម្រាប់អតិថិជនសែលកាត ទទួលបានការបញ្ចុះតម្លៃ 20% នៅលើការចំណាយក្នុង១ វិក័យបត្រ  ដោយគ្រាន់តែបន្តសុពលភាពគម្រោង cellcard បច្ចុប្បន្ន របស់អ្នក ដោយបញ្ចូលលុយចាប់ពី $1.5 ឡើងទៅ ចាប់ពីថ្ងៃនេះ ដល់ថ្ងៃទី 14 ធ្នូ 2025។
+
+*លក្ខខណ្ឌផ្សេងៗត្រូវបានអនុវត្ត។
+ព័ត៌មានលម្អិត: https://www.facebook.com/pizzahutkh",0,sms,mixed,,L035,0,,0,0,Cellcard x Pizza Hut promo SMS.
+L036,"Hello Student
+You have registered for the exam at CADT. Please complete your information by visiting https://bit.ly/cadtreg
+Thank you.",0,sms,en,,L036,0,,0,0,CADT exam registration SMS. Hard negative: 'complete your information' + bit.ly link.
+L037,"Hello <NAME> To build Cambodia's digital skills, please help share the Techo Scholarship Exam with friends & school groups: https://reg.cadt.edu.kh. Thanks!",0,sms,en,,L037,0,,0,0,CADT scholarship SMS. Recipient name was already blanked in the screenshot; replaced with <NAME>.
+L038,"AUPP Spring 2025 Application is Open! 🎓 Apply now to join your dream school: https://bit.ly/BachelorsApplication
+
+Visit our modern campus! We're open Mondays-Saturdays, 9 AM–5 PM! Tour, get advice, and apply on the spot!",0,sms,en,,LT_AUPP_APPLY,0,,0,0,"AUPP admissions SMS. Hard negative: bit.ly link, exclamation-heavy marketing."
+L039,Applications closed soon! 🎓 Apply now to join your dream school: https://bit.ly/BachelorsApplication,0,sms,en,,LT_AUPP_APPLY,0,,0,0,AUPP admissions SMS (same campaign/link as L038). Hard negative: urgency wording.
+L040,កាន់តែរីករាយ!!! កើនទាំងចំណេះ បានទាំងកាដូជាច្រើនពីកម្មវិធី iKnow iKnow  ដូចជា៖ អាហារូបករណ៍សិក្សានៅ សាកលវិទ្យាល័យ NUM ឬ PUC ទូរសព្ទ iPhone14 Pro Max ម៉ូតូ Yamaha X-Ride! តម្លៃត្រឹមតែ15សេន/ថ្ងៃ។ ចុចទីនេះដើម្បីភ្ជាប់ https://bit.ly/clmsmsiknowussd,0,sms,mixed,,LT_IKNOW,0,,1,0,"Telco quiz-subscription promo (iKnow iKnow). Hard negative: prizes (iPhone, motorbike, scholarship) + bit.ly + 'click here', closest legit match to fake_prize scams. Near-duplicate of L041 with price added. | RESOLVED 2026-11-14 after annotator disagreement: legit (real telco promo)"
+L041,កាន់តែរីករាយ!!! កើនទាំងចំណេះ បានទាំងកាដូជាច្រើនពីកម្មវិធី iKnow iKnow  ដូចជា៖ អាហារូបករណ៍សិក្សានៅ សាកលវិទ្យាល័យ NUM ឬ PUC ទូរសព្ទ iPhone14 Pro Max ម៉ូតូ Yamaha X-Ride។ ចុចទីនេះដើម្បីភ្ជាប់ https://bit.ly/clmsmsiknowussd,0,sms,mixed,,LT_IKNOW,0,,0,0,Telco quiz-subscription promo; near-duplicate of L040 (no price line).
+L042,ចូលរួមឆ្លើយសំនួរងាយៗ អំពីចំណេះដឹងទូទៅ និង មេរៀនពីថ្នាក់ទី1 ដល់ 12 ជាមួយកម្មវិធី iKnow iKnow ដើម្បីមានឱកាសទទួលបានកាដូ! ដើម្បីភ្ជាប់ ចុចទីនេះ https://bit.ly/clmsmsiknowussd,0,sms,mixed,,LT_IKNOW,0,,1,0,"Telco quiz-subscription promo, same link as L040. Hard negative: 'chance to win gifts'. | RESOLVED 2026-11-14 after annotator disagreement: legit (real telco promo)"
+L043,<#> DO NOT SHARE THIS CODE with anyone. 8970 is your temporary code for ABA Mobile. CNd3ew20tOY,0,sms,en,,LT_ABA_OTP,0,,0,0,"Sender ABABANK. OTP hard negative. Screenshot has 3 identical messages differing only in the code (8970, 3705, 8304); kept once. Trailing token is the Android SMS-retriever app hash."
+L044,"Your WhatsApp code: 116-557
+
+You can also tap on this link to verify your phone: v.whatsapp.com/116557
+
+Don't share this code with others",0,sms,en,,LT_WHATSAPP_OTP,0,,0,0,"Sender WhatsApp. OTP + 'verify your phone' link, hard negative."
+L045,"<#> Your WhatsApp account is being registered on a new device
+
+Do not share this code with anyone
+Your WhatsApp code: 714-608
+4sgLq1p5sV6",0,sms,en,,LT_WHATSAPP_OTP,0,,0,0,Sender WhatsApp. Second message in same screenshot as L044. Hard negative: 'account registered on a new device' alarm wording.
+L046,Your Apple Account code is: 131250. Do not share it with anyone.,0,sms,en,,LT_APPLE_OTP,0,,0,0,Sender Apple. Both screenshots show the same thread. A second identical message (code 885870) kept once.
+L047,"Your Apple Account code is: 136631. Do not share it with anyone.
+@apple.com #136631 %apple.com",0,sms,en,,LT_APPLE_OTP,0,,0,0,Sender Apple. Domain-bound OTP format (WebOTP); differs from L046 by the trailing @apple.com line.
+L048,"1. Install nmap engine https://nmap.org/download.html
+2. Import the libraries
+3. Check the success status with nmap.PortScanner()",0,telegram,en,,LT_TG_CLASS_INSTR,0,,0,0,"Class group, sender is group owner. Link preview card (nmap.org) omitted. Hard negative: security-tool wording + link."
+L049,Module6_Practice (Google Colab).ipynb,0,telegram,en,,LT_TG_CLASS_NOTEBOOK,1,,0,0,"Filename only (11.2 KB notebook), sent by a classmate right after L048."
+L050,វិក្កយបត្រ_<NAME>_inv_1 … 86_20261028_095806.pdf,0,telegram,mixed,,LT_TG_INVOICE_PDF,1,,0,0,"Filename only, 1.0 MB invoice PDF, forwarded. Person's name in filename replaced by <NAME>; middle truncated by Telegram UI."
+L051,"Bin Packing Problem.pdf
+Group 8: Bin Packing Problem",0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Class group: students submitting project proposals.
+L052,"Group 6_ Project Proposal.pdf
+Group 6: Conflict-free Exam Scheduling at AUPP",0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Class group proposal submission.
+L053,"Group5_Proposal_Sudoku_algorithms.pdf
+Group 5: Sudoku-Algorithms",0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Class group proposal submission.
+L054,"Group_4_FInal_Project_Proposal_Set_Cover_Problem.pdf
+Group 4: Set Cover Problem",0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Class group proposal submission. 'FInal' typo is in the original.
+L055,"Group3: job shop scheduling problem
+Group project (Job shop schedule).pdf",0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,"Two consecutive bubbles from the same sender (text, then file) kept as one row."
+L056,"Group7_Subset_Sum_Proposal.pdf
+Group 7: Subset Sum Problem",0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Class group proposal submission.
+L057,hcp.pdf,0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Filename only (439 KB). Same class group as legit3.
+L058,The_Hamiltonian_Cycle_Pr … P_complete_decision.pdf,0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Forwarded file; middle truncated by Telegram UI.
+L059,"Project_Proposal_Sudoku_Solving.pdf
+Group 1: Sudoku
+Solution: Meet-in-the-Middle Algorithm",0,telegram,en,,LT_TG_PROJECT_PROPOSAL,1,,0,0,Class group proposal submission.
+L060,"Enigma Writeup.pdf
+⌨️ Enigma Write-Up
+Level: Easy
+
+Enigma is an ACTIVE HackTheBox machine. Publishing spoilers, writeups, scripts, flags, or payloads for an active machine violates the HTB rules and can get your account banned. Do not share, post, or publish this document (or any part of it) until the machine is officially retired. These notes are for my own learning and reference only. All testing was performed against a machine I was explicitly authorized to attack, inside the HTB lab environment. The techniques here are for authorized, ethical security testing. Running them against any system you do not own or have written permission to test is illegal. Use responsibly.",0,telegram,en,,LT_TG_HTB_WRITEUP,1,,0,0,"Own outgoing message (3.2 MB PDF + caption). Earlier HTB 'pwned' image card and a truncated 5.9 MB file omitted. Hard negative: 'attack', 'payloads', 'banned', 'Do not share'."
+L061,"<NAME>Rapator.pdf
+<NAME>Rapator.tex",0,telegram,en,,LT_TG_LATEX_CHANNEL,1,,0,0,"Public channel 'LATEX IN KHMER', post forwarded from the author; author name in filenames replaced by <NAME>. Two files in one post."
+L062,"Text And Math Into LaTeX.pdf
+LaTeX in 24 Hours.pdf",0,telegram,en,,LT_TG_LATEX_CHANNEL,1,,0,0,"Public channel 'LATEX IN KHMER', two files in one post (33.0 MB, 7.9 MB)."
+L063,Can you do vdo record,0,telegram,en,,LT_TG_VIDEO_REQUEST,0,,0,0,Private chat; request that led to L064.
+L064,"okay wait bong
+2026-09-07 19-43-27.mkv",0,telegram,en,,LT_TG_VIDEO_REQUEST,1,,0,0,"Reply + 31.2 MB screen recording sent right after, same sender, kept as one row."
+L065,សៀវភៅប្រព័ន្ធសមីការឌីផេរ៉ង់ស្យែល_<NAME>.pdf,0,telegram,km,,LT_TG_MATH_BOOK_CHANNEL,1,,0,0,Public math-book channel 'សៀវភៅគណិតវិទ្យា' (34.5K views). Author name replaced by <NAME>. VERIFY Khmer spelling.
+L066,"កម្រងវិញ្ញាសាគណិតវិទ្យា_<NAME>.pdf
+ក្រាបនៃអនុគមន៍_<NAME>.pdf
+ស្វ៊ីតនៃចំនួនពិត_<NAME>.pdf",0,telegram,km,,LT_TG_MATH_BOOK_CHANNEL,1,,0,0,"Same channel, three posts on June 27 merged into one row. Author name replaced by <NAME>. VERIFY Khmer spelling."
+L067,មេរៀនលីមីតលំហាត់_<NAME>.pdf,0,telegram,km,,LT_TG_MATH_BOOK_CHANNEL,1,,0,0,"Same channel, Aug 26 post. Author name replaced by <NAME>. VERIFY Khmer spelling."
+L068,ចំនួនកុំផ្លិច_<NAME>.pdf,0,telegram,km,,LT_TG_MATH_BOOK_CHANNEL,1,,0,0,"Same channel, Sept 1 post. Author name replaced by <NAME>. VERIFY Khmer spelling."
+L069,"Sucesiones y Series Infinitas.pdf
+Transformaciones en Geom … clidiana y No Euclidiana.pdf
+Trigonometry 8th.pdf
+Trigonometry 9th.pdf
+Trigonometry 11th.pdf",0,telegram,en,,LT_TG_MATH_BOOK_CHANNEL,1,,0,0,"Same math channel, five posts on one day merged. Two titles are Spanish; second truncated by Telegram UI."
+L070,"Chinese Mathematics Comp … Olympiads 1993 - 2001.pdf
+Euclidean Geometry in Mathematical Olympiads.pdf
+First Stepsfor Math Olympians.pdf",0,telegram,en,,LT_TG_MATH_BOOK_CHANNEL,1,,0,0,"Same channel, three posts on Sept 19 2025 merged. 'Stepsfor' spacing is in the original."
+L071,"AK5I8722.jpg
+AK5I8723.jpg
+AK5I8726.jpg
+AK5I8751.jpg
+AK5I8752.jpg",0,telegram,en,,LT_TG_PHOTO_SHARE,1,,0,0,Camera photos sent as uncompressed files (album). Top of album may be cut off.
+L072,"AK5I8755.jpg
+AK5I8756.jpg",0,telegram,en,,LT_TG_PHOTO_SHARE,1,,0,0,Forwarded album of camera photos; forwarder name removed.
+L073,"IMG_4877.MOV
+IMG_5725.MOV
+IMG_0863.MOV",0,telegram,en,,LT_TG_VIDEO_FORWARD,1,,0,0,Three phone videos forwarded by one person from three classmates; names removed.
+L074,"CCNA 2 Final Exam Preparation (2 pages in 1 page).pdf
+សួស្តីបូ ខ្ញុំសូមព្រីនសងខាង បន្តិចទៀតខ្ញុំទៅយក 🙏",0,telegram,mixed,,LT_TG_PRINT_REQUEST,1,,0,0,Student sends a PDF to a print shop and asks for double-sided printing. VERIFY Khmer greeting 'សួស្តីបូ'.
+L075,Assignment on IPv4 and  IPv6 address-pdf-1.pdf,0,telegram,en,,LT_TG_PRINT_REQUEST,1,,0,0,Class PDF forwarded from a 'files' channel to the print shop.
+L076,CCNA3_ENSA_Final_Exam_Answers_Full.pdf,0,telegram,en,,LT_TG_PRINT_REQUEST,1,,0,0,Class PDF forwarded from a classmate (name removed) to the print shop.
+L077,"សួស្តីបង
+ខ្ញុំអាចសុំ print file នេះបានទេបង",0,telegram,mixed,,LT_TG_PRINT_REQUEST,0,,0,0,Print-shop request; the files follow in L078.
+L078,"The 5 sphere of the earth climate system.pdf
+Lesson 13 Climate change the 21st century Issues.pdf
+Lesson 12 Air Quality Issues.pdf
+Lesson 11 Water Management and Water Pollution.pdf
+Lesson 9 Solid waste management and disposal.pdf
+Lesson 7 Biodiversity Issues.pdf
+Lesson 6 Population Characteristics.pdf
+Lesson 5 Kind of Ecosystem and community.pdf
+Lesson 4 Interaction Organism and Environment.pdf
+Lesson 3 Risk, Economic and Environmental Concern.pdf
+Lesson 2 Environmental Ethics.pdf
+Lesson 1 Environmental Interrelation.pdf",0,telegram,en,,LT_TG_PRINT_REQUEST,1,,0,0,"Two forwarded albums (10 + 2 lesson PDFs) from a 'files' channel, merged into one row."
+L079,"Hi everyone, sharing an opportunity to those who are interested in investment field😊
+ACP _ JD _ 202609.pdf",0,telegram,en,,LT_TG_JOB_SHARE,1,,0,1,"Group admin shares a job description PDF. Hard negative: 'opportunity' + 'investment' + file. | RESOLVED 2026-11-19 after annotator disagreement: kept legit (job description PDF from group admin; no link, money request or risky file)"
+L080,"*** Lenovo Legion Y7000 specs as below:
+- CPU: Intel(R) Core(TM) i5-9300H CPU (8 CPUs), ~2.4GHz
+- VGA1: Intel(R) UHD Graphics
+- VGA2: NVIDIA GeForce GTX 1650 4G
+- Ram: 16G DDR4
+- Storage: 256G PCIe + 1TB HDD
+- Screen: 15.6-inch (FHD Display)
+- WiFi / Webcam / Backlit key 💡
+- Condition: 97% new
+- តម្លៃ: 399$
+*** ធានា ៣ខែលើម៉ាស៊ីន និង ១២ខែលើកម្មវិធី
+*** ទទួលបានការថែមជូនចំនួន ៩មុខ
+*** ផ្ញើការដឹកជញ្ជូន 25 ខេត្ត-ក្រុងដោយមិនគិតថ្លៃ
+☎️ Tel: <PHONE> / <PHONE>
+Telegram Channel : https://t.me/pkelectro
+Map 📍: https://maps.app.goo.gl/xYGCr7LsXkQXwyjb6?g_st=ic",0,telegram,mixed,,LT_TG_SHOP_AD,1,,0,0,"Used-laptop shop post with photo, forwarded by a person (name removed). Shop channel/map kept (public business). Hard negative: price, phone, t.me link, short Google Maps link."
+L081,"MPTC - Cyber Arena 2026
+For Webcam Background
+MPTC-Cyber-Arena-2026-Background.png",0,telegram,en,,LT_TG_EVENT_FILE,1,,0,0,Official event group (Ministry of Post and Telecom cyber competition) shares a background image.
+L082,https://github.com/<NAME>/FlagHunting/blob/617449188728f3273903c8fdfe6eb865f632fc3e/Findtheflag.zip,0,telegram,en,,LT_TG_GITHUB_ZIP,0,,0,0,Own GitHub link to a CTF .zip (username removed). Link preview card not transcribed. Legit message with a .zip.
+L083,"https://github.com/<NAME>/FlagHunting/raw/refs/heads/main/Findtheflag.zip
+Findtheflag.zip",0,telegram,en,,LT_TG_GITHUB_ZIP,1,,0,0,Raw GitHub link + the 5.6 MB .zip itself. Legit message with a risky file type.
+S060,"[Xigang Jinxin Entertainment City] Register and get 18.88$ trial bonus, which can be withdrawn 1 billion red envelopes to grab during Spring Festival Recharge during Spr…",1,sms,en,gambling_spam,T60,0,,1,1,Online casino spam from a +855 number. Cut off by the phone's preview. English version of S061 (likely auto-translated).
+S061,"[西港金鑫娱乐城]
+注册即送18.88$体验金 可提现
+春节10亿红包抢不停
+春节充值反100%彩金…",1,sms,zh,gambling_spam,T60,0,,1,1,"Chinese online casino spam ('Sihanoukville Jinxin casino'), +855 number. Cut off by the phone's preview."
+S062,"永旺哈希,3秒开奖,tron公链区块哈希值无人可控!另有更多包养资源,全球可飞!汇旺已上押50万u,来永旺投注.天天抽外围! TG投注机器人: t.me/AEONhashBot?start=sP9zJy4…",1,sms,zh,gambling_spam,T62,0,,1,1,"Crypto 'hash' gambling + escort ads, sender name 'EAON' (fake AEON). Telegram bot link cut off by preview."
+S063,naga755.com naga集团顶级线上娱乐城：下载APP赠送28$首存送50%每日高额奖金送不停…,1,sms,zh,gambling_spam,T63,0,,1,1,Fake NagaWorld online casino; cut off by the phone's preview.
+S064,naga755.com柬埔寨金界顶级线上娱乐城：主营，百家乐，电子等千种游戏任您选择。每天…,1,sms,zh,gambling_spam,T63,0,,1,1,"Same naga755.com casino as S063, different wording; cut off by the phone's preview."
+S065,"澳门新葡京：https://mp333.vip
+注册送18.8美元，首存狂送8888美元奖金！…",1,sms,zh,gambling_spam,T65,0,,1,1,"Fake 'Macau Grand Lisboa' casino, .vip domain, +855 number; cut off by the phone's preview."
+S066,"Hello 👋 I want to ask if you can exchange currency here?
+Yes.
+I need to exchange 6000 USDT for US dollars in cash
+Are you in Phnom Penh?
+How do you calculate the service fee here?
+Okay
+你目前有多少usdt
+You have about 90,000 yuan in cash now, right?
+Can you speak Chinese?
+I want to have a voice chat with you
+Yes, you will be charged a handling fee
+OK
+Could you show me your cash for me to check it?
+If I confirm that you have it, I can go to meet you to exchange it.",1,telegram,en,crypto_exchange_scam,T66,0,,1,1,Scammer's side only (victim's replies and name removed). Telegram auto-translated from Chinese; one line left in Chinese. Asks to see the victim's cash and meet in person (robbery / fake USDT risk).
+S067,"🕹️ដំណឹងជ្រើសរើសបុគ្គលិកបន្ទាន់(ក្រុងប៉ោយប៉ែត)🕹️
+( Add contact )   Wep USA ✅🇺🇸
+
+📲 Typingលើកុំព្យូទ័រ  ចាប់ពី 20 up💻
+📲 ចេះភាសាអង់គ្លេស 30%  ឡើង
+📲 អាយុចាប់ពី18ឆ្នាំដល់39ឆ្នាំ
+
+📲ធ្វើការ12ម៉ោង (ពីម៉ោង9យប់  ដល់  9ព្រឹក )
+👉អត្ថប្រយោជន៍ទទួលបាន:👇
+💵 The basic salary 20000bath
+✅ផ្តល់កន្លែងស្នាក់នៅfree(មានបាយ3ពេលfree)🍽️🏫
+✅ធ្វើការងាល្អមានប្រាក់លើកចិត្តដល់បុគ្គលិកថែមទៀត(2000បាត)
+✅ថ្ងៃឈប់សម្រាក 2 ថ្ងៃ / ខែ
+មានផ្តល់ជូនសម្ភារប្រើប្រាស់ផ្សេងៗ😚
+
+📲 ទីតាំងប៉ោយប៉ែតstar Gold (ចុងស្រស់)
+សម្រាប់ព័ត៌មានបន្ថែម👇
+អាចឆាតមកតេលេក្រាមខ្ញុំផ្ទាល់🔠🔠
+https://t.me/KONKHMER89",1,telegram,mixed,job_scam,T67,0,,1,1,"Urgent 'typing job' in Poipet, 12-hour night shift, salary in baht, free housing: classic scam-compound recruitment."
+S068,"គណនីរបស់អ្នកត្រូវបានរាយការណ៍ថាបានរំលោភលើបទប្បញ្ញត្តិ ហើយយើងនឹងបង្កកវា។ សូមធ្វើបច្ចុប្បន្នភាពប្រព័ន្ធរបស់អ្នកជាបន្ទាន់ ហើយចុចលើតំណភ្ជាប់ផ្លូវការខាងក្រោមដើម្បីភ្ជាប់លេខទូរស័ព្ទចល័តរបស់អ្នកឡើងវិញ។ ប្រសិនបើអ្នកមិនផ្ទៀងផ្ទាត់លេខទូរស័ព្ទចល័តរបស់អ្នកក្នុងរយៈពេល 10 ម៉ោងទេ គណនីរបស់អ្នកនឹងត្រូវបានលុបចោល។ សូមអរគុណចំពោះកិច្ចសហប្រតិបត្តិការរបស់អ្នក!
+https://nbhhhh.cyutiukhk.xyz",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,Sender '...Telegram...'. Link preview impersonates Telegram Web. Recipient's replies omitted.
+S069,"តេឡេក្រាម៖
+
+យោងតាមគោលការណ៍វេទិកា គណនីរបស់អ្នកមានហានិភ័យ។ ដើម្បីរក្សាបរិយាកាសអនឡាញប្រកបដោយសុវត្ថិភាព និងការពារព័ត៌មានអ្នកប្រើប្រាស់ សូមផ្ទៀងផ្ទាត់គណនីរបស់អ្នក:
+
+បើមិនដូច្នោះទេ គណនីរបស់អ្នកនឹងត្រូវបានហាមឃាត់ជាអចិន្ត្រៃយ៍!
+
+➤ https://webz.telemyver.shop",1,telegram,km,account_verification_phishing,TG_VERIFY,0,,1,1,"Sender name 'សេចក្តីជូនដំណឹងអំពីសុវត្ថិភាព…', Telegram shows 'Not an official account'. Preview: 'Telegram Security Center'. Recipient's replies omitted."
+S070,សូមអញ្ជើញបង់ប្រាក់សំណងចំនួន $62.36 នៅថ្ងៃទី១២នេះ(<URL>),1,sms,km,bill_tax_scam,T70,0,,1,1,"Payment demand SMS. The link was scribbled out in the screenshot, so it is written as <URL> and the link features cannot see it."
+S071,"របាយការណ៍ទទួលយកគម្រោង_pdf.rar
+Open it on your computer and take a look",1,telegram,mixed,malicious_file,T71,1,,1,1,16.2 MB .rar named like a PDF ('project acceptance report_pdf.rar'). Recipient's reply omitted.

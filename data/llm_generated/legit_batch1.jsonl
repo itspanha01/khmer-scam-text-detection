@@ -1,0 +1,36 @@
+{"f":"bank_txn_alert","y":0,"src":"sms","t":"You have received 25.00 USD from <NAME>, ABA account *1234 on 07 Nov 2026 14:32. Trx. ID: 177234591823344. Balance: 312.45 USD."}
+{"f":"bank_txn_alert","y":0,"src":"sms","t":"អ្នកបានទទួល 50,000 KHR ពី <NAME> ចូលគណនី *5678 នៅថ្ងៃទី 05/11/2026 09:15។ សមតុល្យ៖ 1,250,000 KHR។"}
+{"f":"bank_txn_alert","y":0,"src":"sms","t":"Payment of 4.50 USD to BROWN COFFEE was successful. Card *8821, 06 Nov 2026 08:12."}
+{"f":"bank_txn_alert","y":0,"src":"sms","t":"ACLEDA: Debit USD 120.00 from A/C ***4521 on 03-11-2026 10:22. Avail Bal USD 845.30. Call 023 994 444 if this was not you."}
+{"f":"bank_txn_alert","y":0,"src":"sms","t":"ACLEDA៖ គណនី ***4521 ត្រូវបានដកប្រាក់ចំនួន 200,000 រៀល នៅ ATM ផ្សារថ្មី ថ្ងៃទី 04-11-2026។ ប្រសិនបើមិនមែនជាអ្នកទេ សូមទាក់ទង 023 994 444។"}
+{"f":"bank_txn_alert","y":0,"src":"sms","t":"Wing: You sent $15.00 to <NAME> (<PHONE>). Fee $0.00. Balance $42.10. Trx ID 8801723344."}
+{"f":"bank_txn_alert","y":0,"src":"sms","t":"Wing៖ អ្នកបានទទួលប្រាក់ $30.00 ពី <NAME>។ សមតុល្យបច្ចុប្បន្ន $72.10។ អរគុណដែលបានប្រើប្រាស់ Wing Bank។"}
+{"f":"bank_txn_alert","y":0,"src":"telegram","t":"ABA PayWay: Payment received $18.00 from <NAME> for Order #10294. Settlement will be made to your merchant account by end of day."}
+{"f":"security_alert_legit","y":0,"src":"sms","t":"ABA Mobile: Your account was accessed from a new device (Samsung A54) on 06 Nov 2026 19:40. If this wasn't you, call 023 225 333 immediately."}
+{"f":"security_alert_legit","y":0,"src":"telegram","t":"New login. Dear <NAME>, we detected a login into your account from a new device on 05/11/2026 at 21:14 UTC.\n\nDevice: Telegram Desktop\nLocation: Phnom Penh, Cambodia\n\nIf this wasn't you, you can terminate that session in Settings > Devices."}
+{"f":"security_alert_legit","y":0,"src":"sms","t":"Google: A new sign-in on Windows. If this was you, you don't need to do anything. If not, check your account activity at myaccount.google.com/notifications"}
+{"f":"security_alert_legit","y":0,"src":"sms","t":"Facebook៖ យើងបានកត់សម្គាល់ការចូលគណនីរបស់អ្នកពីឧបករណ៍ថ្មី។ ប្រសិនបើមិនមែនជាអ្នកទេ សូមចូលទៅកាន់ ការកំណត់ > សុវត្ថិភាព ក្នុងកម្មវិធី ដើម្បីប្តូរពាក្យសម្ងាត់។"}
+{"f":"security_alert_legit","y":0,"src":"sms","t":"ACLEDA mobile៖ ពាក្យសម្ងាត់របស់អ្នកត្រូវបានផ្លាស់ប្តូរដោយជោគជ័យនៅថ្ងៃទី 06/11/2026។ ប្រសិនបើអ្នកមិនបានធ្វើការផ្លាស់ប្តូរនេះទេ សូមទូរស័ព្ទមក 023 994 444 ភ្លាមៗ។"}
+{"f":"otp_legit","y":0,"src":"telegram","t":"Login code: 58213. Do not give this code to anyone, even if they say they are from Telegram!\n\nThis code can be used to log in to your Telegram account. We never ask it for anything else."}
+{"f":"otp_legit","y":0,"src":"sms","t":"<#> 482910 is your Facebook confirmation code. Don't share it. Ld8Yq2mN0aB"}
+{"f":"otp_legit","y":0,"src":"sms","t":"ACLEDA: Your OTP is 735102. Valid for 3 minutes. Never share this code with anyone, including bank staff."}
+{"f":"otp_legit","y":0,"src":"sms","t":"លេខកូដ OTP របស់អ្នកគឺ 619284 សម្រាប់ការចុះឈ្មោះ Wing Bank។ សូមកុំប្រាប់លេខកូដនេះទៅអ្នកណាម្នាក់ឡើយ។"}
+{"f":"otp_legit","y":0,"src":"sms","t":"G-428193 is your Google verification code."}
+{"f":"otp_legit","y":0,"src":"sms","t":"Your Grab verification code is 2741. Never share this code with anyone."}
+{"f":"otp_legit","y":0,"src":"sms","t":"លេខកូដផ្ទៀងផ្ទាត់ Bakong របស់អ្នក៖ 304817។ លេខកូដនេះមានសុពលភាព 5 នាទី។ ធនាគារជាតិនៃកម្ពុជាមិនដែលសុំលេខកូដនេះពីអ្នកទេ។"}
+{"f":"delivery_legit","y":0,"src":"sms","t":"J&T Express: Your parcel 6301129834 is out for delivery today. Courier: <NAME> <PHONE>. Please keep your phone available."}
+{"f":"delivery_legit","y":0,"src":"sms","t":"J&T Express៖ កញ្ចប់លេខ 6301129834 របស់អ្នកបានមកដល់សាខាទួលគោកហើយ។ អ្នកដឹកជញ្ជូននឹងទាក់ទងទៅអ្នកនៅថ្ងៃនេះ។ ប្រាក់ត្រូវបង់ពេលទទួល (COD)៖ $12.50។"}
+{"f":"delivery_legit","y":0,"src":"sms","t":"Grab: Your GrabExpress delivery is complete. Total $2.30 paid by cash. Rate your driver in the app."}
+{"f":"delivery_legit","y":0,"src":"sms","t":"foodpanda៖ ការកម្ម៉ង់របស់អ្នកពីហាង Khmer Kitchen កំពុងដឹកមក! ពេលវេលាប៉ាន់ស្មាន 25-35 នាទី។"}
+{"f":"delivery_legit","y":0,"src":"telegram","t":"សួស្តីបង ខ្ញុំជាអ្នកដឹកអីវ៉ាន់ Virak Buntham។ ខ្ញុំនៅមុខផ្ទះបងហើយ សូមចុះមកយកកញ្ចប់បន្តិច។"}
+{"f":"delivery_legit","y":0,"src":"sms","t":"Your Amazon order has shipped! Estimated delivery: 12-15 Nov. Track your package in the Amazon app or at amazon.com/orders"}
+{"f":"delivery_legit","y":0,"src":"telegram","t":"Order របស់បងបានផ្ញើចេញហើយ តាម J&T 📦 Tracking: 6302248811 ប្រហែល 2 ថ្ងៃដល់ខេត្តសៀមរាប។ អរគុណបងដែលបានគាំទ្រហាងយើង 🙏"}
+{"f":"telco_promo_legit","y":0,"src":"sms","t":"Smart៖ បញ្ចូលទឹកប្រាក់ $1 ថ្ងៃនេះ ទទួលបាន Data 5GB ប្រើបាន 7 ថ្ងៃ! ចុច *500# ឬប្រើកម្មវិធី SmartNas។"}
+{"f":"telco_promo_legit","y":0,"src":"sms","t":"Metfone៖ សូមអរគុណដែលបានបញ្ចូលទឹកប្រាក់ $2។ អ្នកទទួលបាន Bonus 100% ប្រើបានរហូតដល់ 14/11/2026។"}
+{"f":"telco_promo_legit","y":0,"src":"sms","t":"Cellcard: Congratulations! You got 2GB free data for using the Cellcard app this week. Valid for 3 days. Check your balance with *1201#."}
+{"f":"telco_promo_legit","y":0,"src":"sms","t":"Smart៖ ចូលរួមកម្មវិធីចាប់រង្វាន់ប្រចាំខែ ដោយបញ្ចូលទឹកប្រាក់ចាប់ពី $5 ឡើង ដើម្បីមានឱកាសឈ្នះទូរស័ព្ទ iPhone។ លក្ខខណ្ឌ៖ https://www.smart.com.kh/luckydraw"}
+{"f":"telco_promo_legit","y":0,"src":"sms","t":"Metfone: Your monthly plan will renew tomorrow for $3.00. Please make sure you have enough balance. Dial *888# to check."}
+{"f":"bank_promo_legit","y":0,"src":"sms","t":"ABA: Get 10% cashback when you pay with ABA PAY at participating coffee shops until 30 Nov. T&C apply: https://www.ababank.com/en/promotions"}
+{"f":"bank_promo_legit","y":0,"src":"sms","t":"ACLEDA៖ ផ្ទេរប្រាក់តាម ACLEDA mobile ទៅបរទេស ឥតគិតថ្លៃសេវា ពេញមួយខែវិច្ឆិកា។ ព័ត៌មានបន្ថែម 023 994 444"}
+{"f":"bank_promo_legit","y":0,"src":"sms","t":"Wing Bank៖ អបអរសាទរ! អ្នកគឺជាអ្នកឈ្នះរង្វាន់ប្រចាំសប្តាហ៍ ទទួលបាន Cashback $5 ដែលបានបញ្ចូលទៅក្នុងគណនី Wing របស់អ្នករួចហើយ។ មិនចាំបាច់ធ្វើអ្វីបន្ថែមទេ។"}
+{"f":"bank_promo_legit","y":0,"src":"sms","t":"ABA: Your new ABA Visa card is ready for pickup at the Toul Kork branch. Please bring your ID card. Branch hours: Mon-Fri 8:00-16:00."}
