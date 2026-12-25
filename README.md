@@ -102,7 +102,3 @@ Personal names and private phone numbers were replaced with `<NAME>` and `<PHONE
 | [`scamdetect/`](scamdetect) | Text cleaning, security features and models |
 | [`scripts/`](scripts) | Training, evaluation and synthetic data |
 | [`bot/`](bot) | Telegram bot |
-
-## Team
-
-Thai Sopanha and Serey Sovanvatana. Final project for ITM 390 Machine Learning, American University of Phnom Penh, 2026.
